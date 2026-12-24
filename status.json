@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:41:36+00:00",
+ "updated_at": "2026-12-24T16:46:44+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -97,12 +97,12 @@
     {
      "name": "Muneeb Ahmed",
      "status": "working",
-     "jobs_completed": 44,
+     "jobs_completed": 45,
      "work": {
-      "title": "Leo the Lion Learns to Roar",
+      "title": "What Would Happen if the Earth Stopped Spinning?",
       "stage": "script",
-      "message": "Adding a section to reach the length (+1009 words)",
-      "progress": 0.9
+      "message": "Writing the Short",
+      "progress": 0.2
      }
     }
    ]
@@ -154,8 +154,8 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "voiceover",
-      "message": "Narrating scene 20 of 24",
-      "progress": 0.756
+      "message": "Narrating scene 23 of 24",
+      "progress": 0.873
      }
     }
    ]
@@ -173,8 +173,8 @@
      "work": {
       "title": "Finn the Fish Learns to Swim",
       "stage": "render",
-      "message": "Collecting 3D stickers for the cartoon",
-      "progress": 0.02
+      "message": "Animating scene 2 of 7 (cartoon, 6 s)",
+      "progress": 0.144
      }
     },
     {
@@ -231,54 +231,54 @@
  "failed_24h": 15,
  "decisions": [
   {
-   "at": "2026-12-24T16:41:08.087592+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T16:40:51.123865+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 25 December 1100: Baldwin I of Jerusalem” failed at Quality control; re-running it from Script (retry 1)."
-  },
-  {
-   "at": "2026-12-24T16:36:23.209706+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T16:36:06.234387+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Research review for “What Would Happen if the Earth Stopped Spinning?” approved: 6 of 10 claims verified against their sources (1 partly; support score 0.65)."
-  },
-  {
-   "at": "2026-12-24T16:24:41.197760+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T16:22:20.987109+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T16:21:30.807053+00:00",
+   "at": "2026-12-24T16:45:42.172540+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 6 already in production (limit 6)."
   },
   {
-   "at": "2026-12-24T16:21:30.616617+00:00",
+   "at": "2026-12-24T16:45:41.864333+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T16:45:41.846942+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-24T16:21:30.323406+00:00",
+   "at": "2026-12-24T16:45:41.831838+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-24T16:21:29.963375+00:00",
+   "at": "2026-12-24T16:45:41.784297+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 2 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
+  },
+  {
+   "at": "2026-12-24T16:45:41.676036+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
+  },
+  {
+   "at": "2026-12-24T16:45:41.668773+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
+  },
+  {
+   "at": "2026-12-24T16:42:49.330285+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T16:42:33.479073+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Script approval for “Leo the Lion Learns to Roar” sent back for rework: 5 of 6 sections cite verified facts (coverage 0.83); length 49s for a 480s target (×0.1). Needs work."
+  },
+  {
+   "at": "2026-12-24T16:41:08.087592+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
