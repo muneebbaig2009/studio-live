@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI Science Studio · Live</title>
+<style>
+  :root {
+    --bg: #070914; --panel: rgba(20, 24, 48, .72); --panel2: rgba(30, 36, 70, .6); --line: rgba(139, 92, 246, .22);
+    --text: #e8eaf6; --muted: #9aa3c7; --violet: #8b5cf6; --cyan: #22d3ee; --teal: #2dd4bf;
+    --good: #22c55e; --warn: #f59e0b; --bad: #ef4444; --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--text); font: 15px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(1200px 600px at 10% -10%, rgba(139, 92, 246, .25), transparent 60%),
+                radial-gradient(900px 500px at 100% 0%, rgba(34, 211, 238, .14), transparent 60%), var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 18px 16px 40px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 18px; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: .2px; }
+  .brand span { background: linear-gradient(90deg, var(--violet), var(--cyan), var(--teal)); -webkit-background-clip: text;
+                background-clip: text; color: transparent; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-weight: 600;
+          border: 1px solid var(--line); background: var(--panel); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); }
+  .on .dot { background: var(--good); box-shadow: 0 0 0 0 rgba(34, 197, 94, .7); animation: pulse 2s infinite; }
+  .off .dot { background: var(--bad); } .stale .dot { background: var(--warn); }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); } }
+  .updated { color: var(--muted); font-size: 13px; }
+  .tabs { margin-left: auto; display: flex; gap: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+  .tabs button { border: 0; background: transparent; color: var(--muted); padding: 6px 16px; border-radius: 999px; font: inherit; cursor: pointer; }
+  .tabs button.active { background: linear-gradient(90deg, rgba(139, 92, 246, .55), rgba(34, 211, 238, .35)); color: #fff; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; backdrop-filter: blur(6px); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .kpi .label { color: var(--muted); font-size: 13px; } .kpi .value { font-size: 28px; font-weight: 700; margin-top: 2px; }
+  .banner { margin-bottom: 14px; color: var(--muted); } .banner b { color: var(--text); }
+  h2 { font-size: 14px; font-weight: 600; color: var(--muted); margin: 22px 2px 10px; letter-spacing: .3px; }
+  .lead { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .ceo { display: flex; align-items: center; gap: 14px; justify-content: center; }
+  .managers { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; position: relative; }
+  .person { display: flex; align-items: center; gap: 12px; }
+  .person .name { font-weight: 600; } .person .role { color: var(--muted); font-size: 13px; }
+  .stats { display: flex; gap: 14px; margin-top: 10px; color: var(--muted); font-size: 13px; } .stats b { color: var(--text); font-size: 16px; }
+  .shelf { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+  .connector { height: 18px; width: 2px; margin: 0 auto; background: linear-gradient(var(--violet), var(--cyan)); opacity: .7; }
+  .teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .team-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .team-head .t { font-weight: 600; font-size: 16px; } .team-head .s { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .team-head .s.busy { color: var(--good); } .team-head .s.paused { color: var(--warn); }
+  .avatars { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+  .av { position: relative; width: 48px; height: 48px; border-radius: 50%; padding: 2px; flex: none;
+        background: linear-gradient(135deg, #22d3ee, #2dd4bf, #8b5cf6); }
+  .av.lead { background: linear-gradient(135deg, #a78bfa, #818cf8, #67e8f9); } .av.ceo { background: linear-gradient(135deg, #fcd34d, #e879f9, #8b5cf6); }
+  .av .in { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; display: flex; align-items: flex-end; justify-content: center;
+            background: linear-gradient(#1e293b, #020617); }
+  .av img { width: 112%; max-width: none; transform: translateY(6%); }
+  .av .st { position: absolute; right: 0; bottom: 0; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--bg); background: #64748b; }
+  .av .st.working { background: var(--good); } .av .st.paused { background: var(--warn); }
+  .job { margin-top: 10px; padding: 8px 10px; border-radius: 12px; background: var(--panel2); font-size: 13px; }
+  .job .who { color: var(--muted); } .bar { height: 5px; border-radius: 99px; background: rgba(255, 255, 255, .08); margin-top: 7px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--violet), var(--cyan)); }
+  .list { margin: 0; padding: 0; list-style: none; } .list li { padding: 8px 0; border-bottom: 1px solid rgba(255, 255, 255, .06); font-size: 14px; }
+  .list li:last-child { border-bottom: 0; } .muted { color: var(--muted); } a { color: var(--cyan); text-decoration: none; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; }
+  .org { display: grid; gap: 0; }
+  .org-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .member { display: flex; align-items: center; gap: 10px; padding: 7px 0; } .member .n { font-weight: 600; font-size: 14px; }
+  .member .d { color: var(--muted); font-size: 12px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); margin-left: 6px; }
+  .offnote { padding: 26px; text-align: center; font-size: 16px; } .offnote b { font-size: 22px; display: block; margin-bottom: 6px; }
+  footer { margin-top: 26px; color: var(--muted); font-size: 12px; text-align: center; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span>AI Science Studio</span> · Live</div>
+    <div id="state" class="pill"><span class="dot"></span><span id="stateText">Loading…</span></div>
+    <div id="updated" class="updated"></div>
+    <nav class="tabs"><button data-tab="hub" class="active">Hub</button><button data-tab="team">Team</button></nav>
+  </header>
+  <div id="offnote" class="card offnote" hidden></div>
+  <main id="hub"></main>
+  <main id="team" hidden></main>
+  <footer>Read-only view, refreshed every 2 minutes. The studio publishes a new snapshot every few minutes; nothing here can change it.</footer>
+</div>
+
+<script type="module">
+const REPO = "muneebbaig2009/studio-live";
+const DATA_BRANCH = "data";
+let avatar = () => "";
+
+// Same portraits as the studio dashboard (DiceBear Avataaars, drawn in your browser; seeded by name).
+const FEMALE = new Set(["ayesha", "fatima", "jana", "mahnoor", "hira", "sana", "iqra", "maryam", "areeba", "noor", "amna", "rabia",
+  "sidra", "laiba", "khadija", "mehwish", "anam", "hafsa", "mariam", "zoya", "komal", "saima", "zainab"]);
+const FIXED = {
+  "Mirza Muneeb Baig": { top: ["theCaesarAndSidePart"], facialHair: ["beardMedium"], facialHairProbability: 100,
+    clothing: ["blazerAndShirt"], skinColor: ["d08b5b"], hairColor: ["2c1b18"], facialHairColor: ["2c1b18"],
+    mouth: ["smile"], eyes: ["default"], eyebrows: ["defaultNatural"], accessoriesProbability: 0 },
+  "Hamza Qureshi": { top: ["shortFlat"], facialHair: ["beardLight"], facialHairProbability: 100, clothing: ["blazerAndSweater"],
+    accessories: ["prescription02"], accessoriesProbability: 100 },
+  "Saima Javed": { top: ["hijab"], clothing: ["blazerAndShirt"], accessoriesProbability: 0 },
+  "Zainab Malik": { top: ["straight01"], clothing: ["collarAndSweater"], accessoriesProbability: 0 },
+};
+function hash(text) { let h = 2166136261; for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619); return h >>> 0; }
+const pick = (list, n) => list[n % list.length];
+function look(name) {
+  const h = hash(name), female = FEMALE.has((name.trim().split(/\s+/)[0] || "").toLowerCase());
+  const base = { seed: name, skinColor: [pick(["d08b5b", "ae5d29", "edb98a", "d08b5b"], h)],
+    hairColor: [pick(["2c1b18", "4a312c", "2c1b18", "724133"], h >> 3)], facialHairColor: ["2c1b18"],
+    eyes: [pick(["default", "happy", "default", "squint"], h >> 5)], eyebrows: [pick(["defaultNatural", "raisedExcitedNatural", "flatNatural"], h >> 7)],
+    mouth: [pick(["smile", "default", "twinkle", "smile"], h >> 9)],
+    clothing: [pick(["blazerAndShirt", "collarAndSweater", "blazerAndSweater", "shirtCrewNeck", "hoodie"], h >> 11)],
+    clothesColor: [pick(["3c4f5c", "25557c", "5199e4", "65c9ff", "929598", "262e33"], h >> 13)],
+    accessories: [pick(["prescription01", "prescription02", "round"], h >> 15)], accessoriesProbability: (h >> 17) % 5 === 0 ? 100 : 0,
+    backgroundColor: ["transparent"] };
+  if (female) return { ...base, top: [pick(["hijab", "straight01", "longButNotTooLong", "hijab", "bun", "straightAndStrand", "bob"], h >> 19)], facialHairProbability: 0 };
+  return { ...base, top: [pick(["shortFlat", "theCaesar", "theCaesarAndSidePart", "shortWaved", "sides", "shortRound"], h >> 19)],
+    facialHair: [pick(["beardLight", "beardMedium", "moustacheFancy", "beardLight"], h >> 21)], facialHairProbability: (h >> 23) % 3 === 0 ? 0 : 100 };
+}
+try {
+  const [{ createAvatar }, avataaars] = await Promise.all([
+    import("https://cdn.jsdelivr.net/npm/@dicebear/core@9.4.3/+esm"),
+    import("https://cdn.jsdelivr.net/npm/@dicebear/avataaars@9.4.3/+esm")]);
+  const cache = new Map();
+  avatar = (name) => {
+    if (!cache.has(name)) cache.set(name, createAvatar(avataaars, { ...look(name), ...FIXED[name.replace(/ \d+$/, "")] }).toDataUri());
+    return cache.get(name);
+  };
+} catch (e) { console.warn("portraits unavailable", e); }
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const initials = (n) => esc(n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2));
+function face(name, { tier = "", status = "", size = 48 } = {}) {
+  const src = avatar(name);
+  const inner = src ? `<img src="${src}" alt="">` : `<span style="margin:auto;font-weight:700">${initials(name)}</span>`;
+  return `<span class="av ${tier}" style="width:${size}px;height:${size}px" title="${esc(name)}"><span class="in">${inner}</span>${status ? `<span class="st ${status}"></span>` : ""}</span>`;
+}
+const pct = (p) => Math.max(0, Math.min(100, Math.round((p || 0) * 100)));
+function ago(iso) {
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`;
+}
+const clock = (iso, tz) => new Date(iso).toLocaleString("en-GB", { timeZone: tz || undefined, day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+
+function renderHub(d) {
+  const teams = d.teams || [], lines = d.lines || [];
+  const working = teams.reduce((n, t) => n + t.workers.filter((w) => w.status === "working").length, 0);
+  const inProd = lines.reduce((n, l) => n + l.in_production, 0), ready = lines.reduce((n, l) => n + l.ready, 0);
+  const kpi = (label, value) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div></div>`;
+  const uploads = (d.uploads.videos || []).map((v) => `<li>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>` : esc(v.title)}
+      <span class="muted">${v.public_at ? `· public at ${clock(v.public_at, d.timezone)}` : ""}</span></li>`).join("") || `<li class="muted">No uploads yet today</li>`;
+  const managers = lines.map((l) => `<div class="card"><div class="person">${face(l.manager, { tier: "lead", size: 52 })}
+      <div><div class="name">${esc(l.manager)}</div><div class="role">${esc(l.name)} · Manager</div></div></div>
+      <div class="stats"><span><b>${l.in_production}</b> in production</span><span><b>${l.ready}</b> ready to publish</span></div>
+      ${l.shelf.length ? `<ul class="shelf">${l.shelf.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}</div>`).join("");
+  const teamCards = teams.map((t) => {
+    const busy = t.workers.filter((w) => w.status === "working").length;
+    const state = t.paused ? `<span class="s paused">paused</span>` :
+      `<span class="s ${busy ? "busy" : ""}">${busy ? `${busy} working` : "idle"}${t.waiting ? ` · ${t.waiting} waiting` : ""}</span>`;
+    const jobs = t.workers.filter((w) => w.work).map((w) => `<div class="job"><span class="who">${esc(w.name.split(" ")[0])}:</span>
+      ${esc(w.work.message || w.work.stage || "working")} · <b>${esc(w.work.title || "")}</b><div class="bar"><i style="width:${pct(w.work.progress)}%"></i></div></div>`).join("");
+    return `<div class="card"><div class="team-head"><span class="t">${esc(t.name)}</span>${state}</div>
+      <div class="avatars">${t.workers.map((w) => face(w.name, { status: t.paused ? "paused" : w.status })).join("")}</div>${jobs}</div>`;
+  }).join("");
+  document.getElementById("hub").innerHTML = `
+    <div class="kpis">${kpi("Uploads today", `${d.uploads.done} / ${d.uploads.limit}`)}${kpi("In production", inProd)}
+      ${kpi("Ready to publish", ready)}${kpi("Working now", working)}${kpi("Failed steps (24 h)", d.failed_24h)}</div>
+    ${d.plan ? `<div class="card banner"><b>Power plan:</b> ${esc(d.plan)}</div>` : ""}
+    <h2>Leadership</h2>
+    <div class="lead"><div class="card ceo">${face(d.people.ceo, { tier: "ceo", size: 60 })}<div><div class="name" style="font-weight:700">${esc(d.people.ceo)}</div>
+      <div class="muted">CEO · decides which finished videos are uploaded</div></div></div>
+      <div class="connector"></div><div class="managers">${managers}</div></div>
+    <h2>Production teams · shared by all lines</h2><div class="teams">${teamCards}</div>
+    <h2>Today's uploads</h2><div class="card"><ul class="list">${uploads}</ul></div>`;
+}
+
+function renderTeam(d) {
+  const teams = d.teams || [];
+  const cols = teams.map((t) => `<div class="card"><div class="team-head"><span class="t">${esc(t.name)}</span>
+      <span class="s">${t.workers.length} worker${t.workers.length === 1 ? "" : "s"}</span></div>
+      <div class="muted" style="font-size:13px;margin-top:4px">${esc(t.mission || "")}</div>
+      ${t.workers.map((w) => `<div class="member">${face(w.name, { status: t.paused ? "paused" : w.status, size: 40 })}
+        <div><div class="n">${esc(w.name)}${w.status === "working" ? `<span class="tag" style="color:var(--good)">working</span>` : ""}</div>
+        <div class="d">${w.jobs_completed} jobs done${w.work ? ` · now: ${esc(w.work.title || "")}` : ""}</div></div></div>`).join("")}</div>`).join("");
+  const decisions = (d.decisions || []).map((x) => `<li><span class="muted">${clock(x.at, d.timezone)} · ${esc(x.actor)}</span><br>${esc(x.summary)}</li>`).join("")
+    || `<li class="muted">No decisions yet</li>`;
+  const lessons = Object.entries(d.lessons || {}).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<span class="tag">${esc(k)} ×${v}</span>`).join(" ")
+    || `<span class="muted">Nothing yet</span>`;
+  document.getElementById("team").innerHTML = `
+    <div class="org"><div class="org-row"><div class="card person">${face(d.people.ceo, { tier: "ceo", size: 56 })}<div><div class="name">${esc(d.people.ceo)}</div><div class="role">Chief Executive Officer</div></div></div></div>
+      <div class="connector"></div>
+      <div class="org-row">${(d.lines || []).map((l) => `<div class="card person">${face(l.manager, { tier: "lead", size: 48 })}<div><div class="name">${esc(l.manager)}</div><div class="role">${esc(l.name)} Manager</div></div></div>`).join("")}
+        <div class="card person">${face(d.people.hr, { tier: "lead", size: 48 })}<div><div class="name">${esc(d.people.hr)}</div><div class="role">HR Lead</div></div></div></div>
+      <div class="connector"></div></div>
+    <div class="teams">${cols}</div>
+    <div class="grid2"><div><h2>Latest decisions</h2><div class="card"><ul class="list">${decisions}</ul></div></div>
+      <div><h2>What quality control has taught the team</h2><div class="card">${lessons}</div></div></div>`;
+}
+
+async function load() {
+  let d;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/status.json?ref=${DATA_BRANCH}`,
+      { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    d = await r.json();
+  } catch {
+    const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${DATA_BRANCH}/status.json?t=${Date.now()}`);
+    d = await r.json();
+  }
+  const ageMin = (Date.now() - new Date(d.updated_at)) / 60000, stale = !d.off && ageMin > d.interval_min * 2 + 5;
+  const pill = document.getElementById("state");
+  pill.className = "pill " + (d.off ? "off" : stale ? "stale" : "on");
+  document.getElementById("stateText").textContent = d.off ? "Studio is OFF" : stale ? "No signal: laptop off or asleep" : "Studio is ON";
+  document.getElementById("updated").textContent = `last update ${clock(d.updated_at, d.timezone)} (${ago(d.updated_at)})`;
+  const note = document.getElementById("offnote");
+  note.hidden = !(d.off || stale);
+  note.innerHTML = d.off ? `<b>The studio is switched off</b>${esc(d.off_reason || "")} · ${clock(d.updated_at, d.timezone)}. Below is how it looked when it stopped.`
+    : `<b>No update for ${Math.round(ageMin)} minutes</b>The laptop is probably off or asleep. Below is the last snapshot.`;
+  renderHub(d); renderTeam(d);
+}
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("active", x === b));
+  document.getElementById("hub").hidden = b.dataset.tab !== "hub";
+  document.getElementById("team").hidden = b.dataset.tab !== "team";
+}));
+if (location.hash === "#team") document.querySelector('.tabs button[data-tab="team"]').click();
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => history.replaceState(null, "", "#" + b.dataset.tab)));
+load().catch((e) => { document.getElementById("stateText").textContent = "Could not load the status"; console.error(e); });
+setInterval(() => load().catch(() => {}), 120000);
+</script>
+</body>
+</html>
