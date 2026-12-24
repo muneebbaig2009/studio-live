@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:38:51+00:00",
+ "updated_at": "2026-12-24T18:43:57+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -83,8 +83,8 @@
      "work": {
       "title": "Sami the Shark Learns About Senses",
       "stage": "research",
-      "message": "Drafting claims from 8 sources",
-      "progress": 0.3
+      "message": "Verifying claims (batch 1 of 3)",
+      "progress": 0.4
      }
     }
    ]
@@ -116,8 +116,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "storyboard",
-      "message": "Planning scenes 1–4 of 20",
-      "progress": 0.05
+      "message": "Planning scenes 5–8 of 20",
+      "progress": 0.22
      }
     }
    ]
