@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:27:35+00:00",
+ "updated_at": "2026-12-24T17:32:40+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -83,8 +83,8 @@
      "work": {
       "title": "On This Day, 25 December 800: Rome",
       "stage": "research",
-      "message": "Verifying claims (batch 1 of 3)",
-      "progress": 0.4
+      "message": "Verifying claims (batch 2 of 3)",
+      "progress": 0.55
      }
     }
    ]
@@ -93,13 +93,18 @@
    "name": "Scriptwriting",
    "mission": "Turns verified research into narration.",
    "paused": false,
-   "waiting": 2,
+   "waiting": 1,
    "workers": [
     {
      "name": "Muneeb Ahmed",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 46,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "script",
+      "message": "Adding a section to reach the length (+330 words)",
+      "progress": 0.9
+     }
     }
    ]
   },
@@ -111,14 +116,9 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "working",
-     "jobs_completed": 41,
-     "work": {
-      "title": "What Would Happen if the Earth Stopped Spinning?",
-      "stage": "storyboard",
-      "message": "Planning scenes 5–8 of 9",
-      "progress": 0.333
-     }
+     "status": "idle",
+     "jobs_completed": 42,
+     "work": null
     }
    ]
   },
@@ -131,7 +131,7 @@
     {
      "name": "Jana Hussain",
      "status": "idle",
-     "jobs_completed": 50,
+     "jobs_completed": 51,
      "work": null
     }
    ]
@@ -144,9 +144,14 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 46,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "voiceover",
+      "message": "",
+      "progress": 0.0
+     }
     }
    ]
   },
@@ -216,6 +221,11 @@
  "failed_24h": 16,
  "decisions": [
   {
+   "at": "2026-12-24T17:32:28.143169+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Scriptwriting: 1 job(s) waiting up to 50 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
+  },
+  {
    "at": "2026-12-24T17:26:00.442095+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
@@ -259,11 +269,6 @@
    "at": "2026-12-24T17:15:55.888770+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 6 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T17:15:55.852969+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
