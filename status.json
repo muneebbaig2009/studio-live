@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:07:06+00:00",
+ "updated_at": "2026-12-24T17:12:13+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -82,8 +82,8 @@
      "work": {
       "title": "On This Day, 25 December 800: Rome",
       "stage": "research",
-      "message": "Planning searches",
-      "progress": 0.03
+      "message": "Searching research sources",
+      "progress": 0.1
      }
     }
    ]
@@ -163,14 +163,9 @@
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "working",
-     "jobs_completed": 41,
-     "work": {
-      "title": "Sun the Robot Learns About Solar Energy",
-      "stage": "render",
-      "message": "Animating scene 23 of 24 (cartoon, 22 s)",
-      "progress": 0.763
-     }
+     "status": "idle",
+     "jobs_completed": 42,
+     "work": null
     },
     {
      "name": "Hassan Mirza",
@@ -189,12 +184,12 @@
     {
      "name": "Usman Tariq",
      "status": "working",
-     "jobs_completed": 28,
+     "jobs_completed": 29,
      "work": {
-      "title": "Finn the Fish Learns to Swim",
+      "title": "Sun the Robot Learns About Solar Energy",
       "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
+      "message": "Looking for black frames",
+      "progress": 0.2
      }
     }
    ]
@@ -203,7 +198,7 @@
    "name": "SEO & Publishing",
    "mission": "Writes titles and descriptions, and handles YouTube uploads.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Hira Sheikh",
@@ -230,6 +225,21 @@
  ],
  "failed_24h": 15,
  "decisions": [
+  {
+   "at": "2026-12-24T17:12:03.550312+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T17:11:47.855356+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Final video review for “Finn the Fish Learns to Swim” approved: Quality control passed (1 warning(s))."
+  },
+  {
+   "at": "2026-12-24T17:09:44.712775+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T16:51:03.383868+00:00",
    "actor": "Hamza Qureshi",
@@ -264,21 +274,6 @@
    "at": "2026-12-24T16:45:41.676036+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T16:45:41.668773+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T16:42:49.330285+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T16:42:33.479073+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Script approval for “Leo the Lion Learns to Roar” sent back for rework: 5 of 6 sections cite verified facts (coverage 0.83); length 49s for a 480s target (×0.1). Needs work."
   }
  ],
  "lessons": {
