@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:51:51+00:00",
+ "updated_at": "2026-12-24T16:56:56+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -168,20 +168,15 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "render",
-      "message": "Animating scene 2 of 24 (cartoon, 24 s)",
-      "progress": 0.063
+      "message": "Animating scene 10 of 24 (cartoon, 7 s)",
+      "progress": 0.33
      }
     },
     {
      "name": "Hassan Mirza",
-     "status": "working",
-     "jobs_completed": 7,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "render",
-      "message": "Animating scene 5 of 7 (cartoon, 10 s)",
-      "progress": 0.487
-     }
+     "status": "idle",
+     "jobs_completed": 8,
+     "work": null
     }
    ]
   },
@@ -193,9 +188,14 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 28,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "quality",
+      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
+      "progress": 0.68
+     }
     }
    ]
   },
