@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:16:28+00:00",
+ "updated_at": "2026-12-24T16:21:39+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -39,14 +39,14 @@
   {
    "name": "Science explainers",
    "manager": "Hamza Qureshi",
-   "in_production": 2,
+   "in_production": 1,
    "ready": 0,
    "shelf": []
   },
   {
    "name": "On this day in history",
    "manager": "Saima Javed",
-   "in_production": 1,
+   "in_production": 2,
    "ready": 1,
    "shelf": [
     "On This Day, 24 December 1826: United States Military Academy"
@@ -67,7 +67,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -101,8 +101,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Writing section 5 of 5: Leo Learns to Roar",
-      "progress": 0.75
+      "message": "Editing the section 4",
+      "progress": 0.927
      }
     }
    ]
@@ -139,19 +139,29 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 2,
+   "waiting": 0,
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 45,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "voiceover",
+      "message": "Narrating scene 4 of 7",
+      "progress": 0.419
+     }
     },
     {
      "name": "Sana Pervaiz",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 3,
-     "work": null
+     "work": {
+      "title": "Sun the Robot Learns About Solar Energy",
+      "stage": "voiceover",
+      "message": "Narrating scene 4 of 24",
+      "progress": 0.136
+     }
     }
    ]
   },
@@ -169,14 +179,9 @@
     },
     {
      "name": "Hassan Mirza",
-     "status": "working",
-     "jobs_completed": 6,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "render",
-      "message": "Animating scene 9 of 9 (cartoon, 13 s)",
-      "progress": 0.741
-     }
+     "status": "idle",
+     "jobs_completed": 7,
+     "work": null
     }
    ]
   },
@@ -184,18 +189,13 @@
    "name": "Quality Control",
    "mission": "Checks audio, video, captions and facts before release.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 28,
-     "work": {
-      "title": "Why Do Leaves Change Colors in Autumn?",
-      "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
-     }
+     "work": null
     }
    ]
   },
@@ -228,62 +228,62 @@
    ]
   }
  ],
- "failed_24h": 13,
+ "failed_24h": 14,
  "decisions": [
   {
-   "at": "2026-12-24T16:05:42.144995+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Research review for “Leo the Lion Learns to Roar” approved: 6 of 10 claims verified against their sources (0 partly; support score 0.60)."
-  },
-  {
-   "at": "2026-12-24T16:04:00.623296+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik moved Ahmed Farooq off Storyboard: team idle for 30+ min with 2 workers; keeping 1."
-  },
-  {
-   "at": "2026-12-24T15:57:25.945779+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik hired Iqra Butt into Research & Fact-checking: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
-  },
-  {
-   "at": "2026-12-24T15:57:25.838441+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Research & Fact-checking is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
-  },
-  {
-   "at": "2026-12-24T15:52:37.932784+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:52:22.767943+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:52:07.684195+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui started “Leo the Lion Learns to Roar” as a long video: best waiting cartoon topic (score 0.68 = interest 0.80, confidence 0.60, competition unknown)."
-  },
-  {
-   "at": "2026-12-24T15:52:07.594847+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T15:51:21.603036+00:00",
+   "at": "2026-12-24T16:21:30.807053+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 6 already in production (limit 6)."
   },
   {
-   "at": "2026-12-24T15:51:17.330801+00:00",
+   "at": "2026-12-24T16:21:30.616617+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T16:21:30.323406+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T16:21:29.963375+00:00",
+   "actor": "Mirza Muneeb Baig",
+   "summary": "The CEO is holding 2 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
+  },
+  {
+   "at": "2026-12-24T16:21:29.617273+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
+  },
+  {
+   "at": "2026-12-24T16:18:19.104580+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T16:18:03.748382+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed started “On This Day, 25 December 800: Rome” as a Short for 25 December: best waiting history topic (score 0.78 = interest 0.88, confidence 0.80, competition 0.5)."
+  },
+  {
+   "at": "2026-12-24T16:18:03.425520+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T16:18:02.946886+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T16:05:42.144995+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Research review for “Leo the Lion Learns to Roar” approved: 6 of 10 claims verified against their sources (0 partly; support score 0.60)."
   }
  ],
  "lessons": {
   "facts": 1,
   "length": 3,
-  "bubbles": 3
+  "bubbles": 4
  }
 }
