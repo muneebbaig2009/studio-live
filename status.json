@@ -1,0 +1,274 @@
+{
+ "updated_at": "2026-12-24T14:34:27+00:00",
+ "off": false,
+ "off_reason": "",
+ "timezone": "Asia/Karachi",
+ "interval_min": 5,
+ "uploads": {
+  "done": 4,
+  "limit": 4,
+  "videos": [
+   {
+    "title": "Tina the Turtle Learns to Blink",
+    "public_at": "2026-12-24T13:35:00+00:00",
+    "url": "https://youtu.be/bwERp1Shldg"
+   },
+   {
+    "title": "Self-Driving Cars Are Super Smart! How Do They Work?",
+    "public_at": "2026-12-24T09:25:00+00:00",
+    "url": "https://youtu.be/98fa6XYHoS4"
+   },
+   {
+    "title": "How Does Virtual Reality Work?",
+    "public_at": "2026-12-24T16:10:00+00:00",
+    "url": null
+   },
+   {
+    "title": "Unearthing the First Pots: A Step Back in Time",
+    "public_at": "2026-12-24T14:50:00+00:00",
+    "url": null
+   }
+  ]
+ },
+ "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (0 ready now).",
+ "people": {
+  "ceo": "Mirza Muneeb Baig",
+  "hr": "Zainab Malik"
+ },
+ "lines": [
+  {
+   "name": "Science explainers",
+   "manager": "Hamza Qureshi",
+   "in_production": 2,
+   "ready": 0,
+   "shelf": []
+  },
+  {
+   "name": "On this day in history",
+   "manager": "Saima Javed",
+   "in_production": 2,
+   "ready": 0,
+   "shelf": []
+  },
+  {
+   "name": "Cartoon stories",
+   "manager": "Areeba Siddiqui",
+   "in_production": 4,
+   "ready": 0,
+   "shelf": []
+  }
+ ],
+ "teams": [
+  {
+   "name": "Research & Fact-checking",
+   "mission": "Finds topics, gathers sources and verifies every claim.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Ayesha Siddiqui",
+     "status": "idle",
+     "jobs_completed": 28,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "Scriptwriting",
+   "mission": "Turns verified research into narration.",
+   "paused": false,
+   "waiting": 1,
+   "workers": [
+    {
+     "name": "Muneeb Ahmed",
+     "status": "working",
+     "jobs_completed": 42,
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "script",
+      "message": "Writing section 3 of 3: Expanding the Kingdom",
+      "progress": 0.65
+     }
+    }
+   ]
+  },
+  {
+   "name": "Storyboard",
+   "mission": "Plans scenes and visuals for each part of the script.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Fatima Raza",
+     "status": "idle",
+     "jobs_completed": 39,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "Visual Assets",
+   "mission": "Collects licensed images and diagrams for each scene.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Jana Hussain",
+     "status": "idle",
+     "jobs_completed": 47,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "Voice & Subtitles",
+   "mission": "Records the narration and times the subtitles.",
+   "paused": false,
+   "waiting": 4,
+   "workers": [
+    {
+     "name": "Bilal Chaudhry",
+     "status": "idle",
+     "jobs_completed": 41,
+     "work": null
+    },
+    {
+     "name": "Sana Pervaiz",
+     "status": "idle",
+     "jobs_completed": 2,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "Animation & Assembly",
+   "mission": "Animates scenes and assembles the final video.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Mahnoor Iqbal",
+     "status": "working",
+     "jobs_completed": 38,
+     "work": {
+      "title": "How Does a Refrigerator Work?",
+      "stage": "render",
+      "message": "Animating scene 2 of 10 (cartoon, 29 s)",
+      "progress": 0.11
+     }
+    },
+    {
+     "name": "Hassan Mirza",
+     "status": "working",
+     "jobs_completed": 3,
+     "work": {
+      "title": "Zee the Zebra Learns About Hydration",
+      "stage": "render",
+      "message": "Animating scene 13 of 27 (cartoon, 14 s)",
+      "progress": 0.386
+     }
+    }
+   ]
+  },
+  {
+   "name": "Quality Control",
+   "mission": "Checks audio, video, captions and facts before release.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Usman Tariq",
+     "status": "idle",
+     "jobs_completed": 26,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "SEO & Publishing",
+   "mission": "Writes titles and descriptions, and handles YouTube uploads.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Hira Sheikh",
+     "status": "idle",
+     "jobs_completed": 51,
+     "work": null
+    }
+   ]
+  },
+  {
+   "name": "Analytics & Insights",
+   "mission": "Reads channel performance and finds what works.",
+   "paused": false,
+   "waiting": 0,
+   "workers": [
+    {
+     "name": "Ali Rana",
+     "status": "idle",
+     "jobs_completed": 8,
+     "work": null
+    }
+   ]
+  }
+ ],
+ "failed_24h": 10,
+ "decisions": [
+  {
+   "at": "2026-12-24T14:30:22.195776+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T14:29:50.895389+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 24 December 1826: United States Military Academy” failed at Quality control; re-running it from Storyboard (retry 2)."
+  },
+  {
+   "at": "2026-12-24T14:28:07.924743+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T14:27:52.542662+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 8 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T14:27:52.098970+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T14:27:36.601887+00:00",
+   "actor": "Saima Javed",
+   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” sent back for rework: 3 of 4 sections cite verified facts (coverage 0.75); length 60s for a 300s target (×0.2). Needs work."
+  },
+  {
+   "at": "2026-12-24T14:19:48.783311+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 25 December 1100: Baldwin I of Jerusalem” failed at Script; re-running it from Script (retry 1)."
+  },
+  {
+   "at": "2026-12-24T14:14:37.920212+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T14:11:43.789092+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T14:11:41.959425+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sky the Raindrop Learns About Clouds” failed at Quality control again after its retries; leaving it for a person."
+  }
+ ],
+ "lessons": {
+  "facts": 1,
+  "length": 1,
+  "bubbles": 2
+ }
+}
