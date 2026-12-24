@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:53:10+00:00",
+ "updated_at": "2026-12-24T17:58:18+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -68,13 +68,18 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 2,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 29,
-     "work": null
+     "work": {
+      "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
+      "stage": "research",
+      "message": "Planning searches",
+      "progress": 0.03
+     }
     },
     {
      "name": "Iqra Butt",
@@ -97,8 +102,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Writing section 3 of 5: Cycling for Health",
-      "progress": 0.45
+      "message": "Writing section 5 of 5: Closing and Lesson",
+      "progress": 0.75
      }
     }
    ]
@@ -111,14 +116,9 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "working",
-     "jobs_completed": 42,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "storyboard",
-      "message": "Planning scenes 5–11 of 12",
-      "progress": 0.05
-     }
+     "status": "idle",
+     "jobs_completed": 43,
+     "work": null
     }
    ]
   },
@@ -131,7 +131,7 @@
     {
      "name": "Jana Hussain",
      "status": "idle",
-     "jobs_completed": 51,
+     "jobs_completed": 52,
      "work": null
     }
    ]
@@ -144,9 +144,14 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 47,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "voiceover",
+      "message": "Narrating scene 4 of 12",
+      "progress": 0.253
+     }
     }
    ]
   },
@@ -221,6 +226,11 @@
  "failed_24h": 16,
  "decisions": [
   {
+   "at": "2026-12-24T17:56:13.797891+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
    "at": "2026-12-24T17:48:13.241331+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
@@ -264,11 +274,6 @@
    "at": "2026-12-24T17:40:51.755838+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T17:40:35.740351+00:00",
-   "actor": "Saima Javed",
-   "summary": "Research review for “On This Day, 25 December 800: Rome” approved: 8 of 10 claims verified against their sources (1 partly; support score 0.85)."
   }
  ],
  "lessons": {
