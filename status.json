@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:09:59+00:00",
+ "updated_at": "2026-12-24T15:15:05+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -101,14 +101,9 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "working",
-     "jobs_completed": 39,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "storyboard",
-      "message": "Planning scenes 9–9 of 9",
-      "progress": 0.617
-     }
+     "status": "idle",
+     "jobs_completed": 40,
+     "work": null
     },
     {
      "name": "Ahmed Farooq",
@@ -117,8 +112,8 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "storyboard",
-      "message": "Planning scenes 2–14 of 24",
-      "progress": 0.05
+      "message": "Planning scenes 15–18 of 24",
+      "progress": 0.263
      }
     }
    ]
@@ -132,7 +127,7 @@
     {
      "name": "Jana Hussain",
      "status": "idle",
-     "jobs_completed": 47,
+     "jobs_completed": 48,
      "work": null
     }
    ]
@@ -141,18 +136,13 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 3,
+   "waiting": 4,
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "working",
-     "jobs_completed": 41,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "voiceover",
-      "message": "",
-      "progress": 0.0
-     }
+     "status": "idle",
+     "jobs_completed": 42,
+     "work": null
     },
     {
      "name": "Sana Pervaiz",
@@ -166,7 +156,7 @@
    "name": "Animation & Assembly",
    "mission": "Animates scenes and assembles the final video.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Mahnoor Iqbal",
@@ -181,8 +171,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 25 of 27 (cartoon, 13 s)",
-      "progress": 0.741
+      "message": "Assembling the final video",
+      "progress": 0.9
      }
     }
    ]
@@ -191,13 +181,18 @@
    "name": "Quality Control",
    "mission": "Checks audio, video, captions and facts before release.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 26,
-     "work": null
+     "work": {
+      "title": "How Does a Refrigerator Work?",
+      "stage": "quality",
+      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
+      "progress": 0.68
+     }
     }
    ]
   },
@@ -232,6 +227,16 @@
  ],
  "failed_24h": 10,
  "decisions": [
+  {
+   "at": "2026-12-24T15:13:45.206981+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:13:29.062236+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:09:44.469408+00:00",
    "actor": "Hamza Qureshi",
@@ -271,16 +276,6 @@
    "at": "2026-12-24T14:37:49.219525+00:00",
    "actor": "Zainab Malik",
    "summary": "Zainab Malik hired Iqra Butt into Scriptwriting: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
-  },
-  {
-   "at": "2026-12-24T14:37:49.104194+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Scriptwriting is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
-  },
-  {
-   "at": "2026-12-24T14:30:22.195776+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
