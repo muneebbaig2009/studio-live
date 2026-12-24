@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:58:18+00:00",
+ "updated_at": "2026-12-24T18:03:13+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -77,8 +77,8 @@
      "work": {
       "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
       "stage": "research",
-      "message": "Planning searches",
-      "progress": 0.03
+      "message": "Drafting claims from 8 sources",
+      "progress": 0.3
      }
     },
     {
@@ -93,7 +93,7 @@
    "name": "Scriptwriting",
    "mission": "Turns verified research into narration.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 2,
    "workers": [
     {
      "name": "Muneeb Ahmed",
@@ -102,8 +102,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Writing section 5 of 5: Closing and Lesson",
-      "progress": 0.75
+      "message": "Editing the section 5",
+      "progress": 0.933
      }
     }
    ]
@@ -149,8 +149,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "voiceover",
-      "message": "Narrating scene 4 of 12",
-      "progress": 0.253
+      "message": "Narrating scene 8 of 12",
+      "progress": 0.563
      }
     }
    ]
@@ -183,14 +183,9 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 29,
-     "work": {
-      "title": "What Would Happen if the Earth Stopped Spinning?",
-      "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
-     }
+     "work": null
     }
    ]
   },
@@ -223,8 +218,23 @@
    ]
   }
  ],
- "failed_24h": 16,
+ "failed_24h": 17,
  "decisions": [
+  {
+   "at": "2026-12-24T18:02:35.913834+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Scriptwriting: 2 job(s) waiting up to 22 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
+  },
+  {
+   "at": "2026-12-24T17:59:46.975598+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T17:59:29.997260+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“What Would Happen if the Earth Stopped Spinning?” failed at Quality control; re-running it from Script (retry 1)."
+  },
   {
    "at": "2026-12-24T17:56:13.797891+00:00",
    "actor": "Hamza Qureshi",
@@ -259,25 +269,10 @@
    "at": "2026-12-24T17:46:00.500114+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 3 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T17:45:59.092021+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T17:45:58.855457+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T17:40:51.755838+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
-  "facts": 3,
+  "facts": 4,
   "length": 4,
   "bubbles": 4
  }
