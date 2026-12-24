@@ -1,36 +1,15 @@
 {
- "updated_at": "2026-12-24T18:49:03+00:00",
+ "updated_at": "2026-12-24T19:22:16+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
  "interval_min": 5,
  "uploads": {
-  "done": 4,
+  "done": 0,
   "limit": 4,
-  "videos": [
-   {
-    "title": "Tina the Turtle Learns to Blink",
-    "public_at": "2026-12-24T13:35:00+00:00",
-    "url": "https://youtu.be/bwERp1Shldg"
-   },
-   {
-    "title": "Self-Driving Cars Are Super Smart! How Do They Work?",
-    "public_at": "2026-12-24T09:25:00+00:00",
-    "url": "https://youtu.be/98fa6XYHoS4"
-   },
-   {
-    "title": "How Does Virtual Reality Work?",
-    "public_at": "2026-12-24T16:10:00+00:00",
-    "url": "https://youtu.be/PUKnQc7C-eU"
-   },
-   {
-    "title": "Unearthing the First Pots: A Step Back in Time",
-    "public_at": "2026-12-24T14:50:00+00:00",
-    "url": "https://youtu.be/MObdRKbv7OQ"
-   }
-  ]
+  "videos": []
  },
- "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (3 ready now).",
+ "plan": "",
  "people": {
   "ceo": "Mirza Muneeb Baig",
   "hr": "Zainab Malik"
@@ -47,10 +26,8 @@
    "name": "On this day in history",
    "manager": "Saima Javed",
    "in_production": 2,
-   "ready": 1,
-   "shelf": [
-    "On This Day, 24 December 1826: United States Military Academy"
-   ]
+   "ready": 0,
+   "shelf": []
   },
   {
    "name": "Cartoon stories",
@@ -161,12 +138,6 @@
      "status": "idle",
      "jobs_completed": 43,
      "work": null
-    },
-    {
-     "name": "Hassan Mirza",
-     "status": "idle",
-     "jobs_completed": 9,
-     "work": null
     }
    ]
   },
@@ -221,6 +192,26 @@
  "failed_24h": 17,
  "decisions": [
   {
+   "at": "2026-12-24T19:22:10.442696+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
+  },
+  {
+   "at": "2026-12-24T19:22:10.169508+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
+  },
+  {
+   "at": "2026-12-24T19:22:08.136479+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik moved Hassan Mirza off Animation & Assembly: team idle for 30+ min with 2 workers; keeping 1."
+  },
+  {
+   "at": "2026-12-24T19:22:08.099545+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Storyboard: 2 job(s) waiting up to 54 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
+  },
+  {
    "at": "2026-12-24T18:48:31.564913+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
@@ -249,26 +240,6 @@
    "at": "2026-12-24T18:46:26.967391+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 3 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T18:46:26.858168+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T18:46:26.841468+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T18:38:38.227840+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Storyboard: 2 job(s) waiting up to 10 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
-  },
-  {
-   "at": "2026-12-24T18:35:07.955594+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
