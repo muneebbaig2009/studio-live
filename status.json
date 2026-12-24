@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:18:40+00:00",
+ "updated_at": "2026-12-24T18:23:36+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -77,8 +77,8 @@
      "work": {
       "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
       "stage": "research",
-      "message": "Verifying claims (batch 1 of 3)",
-      "progress": 0.4
+      "message": "Verifying claims (batch 2 of 3)",
+      "progress": 0.55
      }
     },
     {
@@ -163,8 +163,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "render",
-      "message": "Animating scene 5 of 12 (cartoon, 17 s)",
-      "progress": 0.297
+      "message": "Animating scene 8 of 12 (cartoon, 18 s)",
+      "progress": 0.497
      }
     },
     {
