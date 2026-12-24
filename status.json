@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:43:57+00:00",
+ "updated_at": "2026-12-24T18:49:03+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -116,8 +116,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "storyboard",
-      "message": "Planning scenes 5–8 of 20",
-      "progress": 0.22
+      "message": "Planning scenes 9–12 of 20",
+      "progress": 0.39
      }
     }
    ]
@@ -183,8 +183,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
+      "message": "Transcribing the narration with Whisper",
+      "progress": 0.7
      }
     }
    ]
@@ -221,6 +221,46 @@
  "failed_24h": 17,
  "decisions": [
   {
+   "at": "2026-12-24T18:48:31.564913+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
+  },
+  {
+   "at": "2026-12-24T18:46:27.187903+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T18:46:27.126455+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T18:46:27.094772+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T18:46:27.064818+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T18:46:26.967391+00:00",
+   "actor": "Mirza Muneeb Baig",
+   "summary": "The CEO is holding 3 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
+  },
+  {
+   "at": "2026-12-24T18:46:26.858168+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
+  },
+  {
+   "at": "2026-12-24T18:46:26.841468+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
+  },
+  {
    "at": "2026-12-24T18:38:38.227840+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Storyboard: 2 job(s) waiting up to 10 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
@@ -229,46 +269,6 @@
    "at": "2026-12-24T18:35:07.955594+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T18:34:52.277427+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Research review for “Magnetic Marvels: Antiferromagnetic Thin Films” approved: 7 of 10 claims verified against their sources (0 partly; support score 0.70)."
-  },
-  {
-   "at": "2026-12-24T18:34:52.120782+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Script approval for “What Would Happen if the Earth Stopped Spinning?” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 66s for a 55s target (×1.2)."
-  },
-  {
-   "at": "2026-12-24T18:28:44.328542+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T18:28:28.576769+00:00",
-   "actor": "Saima Javed",
-   "summary": "Script approval for “On This Day, 25 December 800: Rome” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 55s for a 55s target (×1.0)."
-  },
-  {
-   "at": "2026-12-24T18:26:16.621021+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T18:18:21.575825+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
-  },
-  {
-   "at": "2026-12-24T18:16:14.421897+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 6 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T18:16:14.358908+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
