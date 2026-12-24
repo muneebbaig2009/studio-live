@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:53:15+00:00",
+ "updated_at": "2026-12-24T20:24:25+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -11,6 +11,11 @@
    {
     "title": "Sky the Raindrop Learns About Clouds",
     "public_at": "2026-12-25T07:35:00+00:00",
+    "url": null
+   },
+   {
+    "title": "Finn the Fish Learns to Swim",
+    "public_at": "2026-12-25T05:25:00+00:00",
     "url": null
    }
   ]
@@ -38,7 +43,7 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 3,
+   "in_production": 2,
    "ready": 0,
    "shelf": []
   }
@@ -48,7 +53,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -72,9 +77,14 @@
    "workers": [
     {
      "name": "Muneeb Ahmed",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 50,
-     "work": null
+     "work": {
+      "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
+      "stage": "script",
+      "message": "Outlining the script",
+      "progress": 0.1
+     }
     }
    ]
   },
@@ -86,9 +96,14 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 43,
-     "work": null
+     "work": {
+      "title": "Leo the Lion Learns to Roar",
+      "stage": "storyboard",
+      "message": "Planning scenes 1–4 of 20",
+      "progress": 0.05
+     }
     }
    ]
   },
@@ -147,8 +162,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "quality",
-      "message": "Transcribing the narration with Whisper",
-      "progress": 0.7
+      "message": "Looking for black frames",
+      "progress": 0.2
      }
     }
    ]
@@ -161,14 +176,9 @@
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "working",
-     "jobs_completed": 55,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "upload",
-      "message": "Starting the upload",
-      "progress": 0.02
-     }
+     "status": "idle",
+     "jobs_completed": 56,
+     "work": null
     }
    ]
   },
@@ -190,6 +200,36 @@
  "failed_24h": 17,
  "decisions": [
   {
+   "at": "2026-12-24T19:53:32.451132+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 7 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T19:53:32.272206+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T19:53:32.142322+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T19:53:32.078855+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T19:53:31.942312+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T19:53:31.054170+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Freed 131 MB from “Sky the Raindrop Learns About Clouds”: posted on YouTube. The records stay."
+  },
+  {
    "at": "2026-12-24T19:53:05.949992+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
@@ -208,36 +248,6 @@
    "at": "2026-12-24T19:22:32.707381+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 7 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T19:22:32.248427+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:22:32.124352+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:22:31.930649+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:22:31.743044+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:22:31.008574+00:00",
-   "actor": "Mirza Muneeb Baig",
-   "summary": "Mirza Muneeb Baig approved “Sky the Raindrop Learns About Clouds” (Short, score 0.69) for upload: quality 1.00, expected reach 0.47. Still on the shelf: “Finn the Fish Learns to Swim” (Short, score 0.66)."
-  },
-  {
-   "at": "2026-12-24T19:22:29.766974+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed rejected “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.70): its date (24 December 2026) passed before an upload slot was free. Files deleted (71 MB freed); the record stays …"
   }
  ],
  "lessons": {
