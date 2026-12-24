@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:01:16+00:00",
+ "updated_at": "2026-12-24T16:06:11+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -71,14 +71,9 @@
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "working",
-     "jobs_completed": 28,
-     "work": {
-      "title": "Leo the Lion Learns to Roar",
-      "stage": "research",
-      "message": "Verifying claims (batch 2 of 3)",
-      "progress": 0.55
-     }
+     "status": "idle",
+     "jobs_completed": 29,
+     "work": null
     },
     {
      "name": "Iqra Butt",
@@ -101,9 +96,14 @@
    "workers": [
     {
      "name": "Muneeb Ahmed",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 44,
-     "work": null
+     "work": {
+      "title": "Leo the Lion Learns to Roar",
+      "stage": "script",
+      "message": "Outlining the script",
+      "progress": 0.1
+     }
     }
    ]
   },
@@ -117,12 +117,6 @@
      "name": "Fatima Raza",
      "status": "idle",
      "jobs_completed": 41,
-     "work": null
-    },
-    {
-     "name": "Ahmed Farooq",
-     "status": "idle",
-     "jobs_completed": 1,
      "work": null
     }
    ]
@@ -149,14 +143,9 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "working",
-     "jobs_completed": 44,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "voiceover",
-      "message": "Narrating scene 9 of 9",
-      "progress": 0.847
-     }
+     "status": "idle",
+     "jobs_completed": 45,
+     "work": null
     },
     {
      "name": "Sana Pervaiz",
@@ -174,20 +163,20 @@
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "working",
-     "jobs_completed": 40,
-     "work": {
-      "title": "Why Do Leaves Change Colors in Autumn?",
-      "stage": "render",
-      "message": "Animating scene 13 of 13 (cartoon, 16 s)",
-      "progress": 0.768
-     }
+     "status": "idle",
+     "jobs_completed": 41,
+     "work": null
     },
     {
      "name": "Hassan Mirza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 6,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "render",
+      "message": "Animating scene 3 of 9 (cartoon, 18 s)",
+      "progress": 0.208
+     }
     }
    ]
   },
@@ -199,9 +188,14 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 28,
-     "work": null
+     "work": {
+      "title": "Why Do Leaves Change Colors in Autumn?",
+      "stage": "quality",
+      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
+      "progress": 0.68
+     }
     }
    ]
   },
@@ -236,6 +230,16 @@
  ],
  "failed_24h": 13,
  "decisions": [
+  {
+   "at": "2026-12-24T16:05:42.144995+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Research review for “Leo the Lion Learns to Roar” approved: 6 of 10 claims verified against their sources (0 partly; support score 0.60)."
+  },
+  {
+   "at": "2026-12-24T16:04:00.623296+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik moved Ahmed Farooq off Storyboard: team idle for 30+ min with 2 workers; keeping 1."
+  },
   {
    "at": "2026-12-24T15:57:25.945779+00:00",
    "actor": "Zainab Malik",
@@ -275,16 +279,6 @@
    "at": "2026-12-24T15:51:17.330801+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T15:51:17.282635+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T15:51:17.039210+00:00",
-   "actor": "Mirza Muneeb Baig",
-   "summary": "The CEO is holding 1 recommended video(s); next up “Sky the Raindrop Learns About Clouds” (Short, score 0.69). Waiting for tomorrow's upload slots (today's 4 are used)."
   }
  ],
  "lessons": {
