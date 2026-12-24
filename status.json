@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:42:55+00:00",
+ "updated_at": "2026-12-24T17:48:03+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -169,8 +169,8 @@
      "work": {
       "title": "What Would Happen if the Earth Stopped Spinning?",
       "stage": "render",
-      "message": "Animating scene 4 of 9 (cartoon, 10 s)",
-      "progress": 0.297
+      "message": "Animating scene 9 of 9 (cartoon, 9 s)",
+      "progress": 0.741
      }
     }
    ]
@@ -221,6 +221,41 @@
  "failed_24h": 16,
  "decisions": [
   {
+   "at": "2026-12-24T17:46:01.506247+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T17:46:01.254251+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T17:46:01.075054+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T17:46:00.814229+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T17:46:00.500114+00:00",
+   "actor": "Mirza Muneeb Baig",
+   "summary": "The CEO is holding 3 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
+  },
+  {
+   "at": "2026-12-24T17:45:59.092021+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
+  },
+  {
+   "at": "2026-12-24T17:45:58.855457+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
+  },
+  {
    "at": "2026-12-24T17:40:51.755838+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
@@ -232,41 +267,6 @@
   },
   {
    "at": "2026-12-24T17:37:58.786929+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T17:37:43.221235+00:00",
-   "actor": "Saima Javed",
-   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: 4 of 9 sections cite verified facts (coverage 0.44); length 213s for a 300s target (×0.71). Needs work. Already reworked once: accept…"
-  },
-  {
-   "at": "2026-12-24T17:32:28.143169+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Scriptwriting: 1 job(s) waiting up to 50 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
-  },
-  {
-   "at": "2026-12-24T17:26:00.442095+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T17:26:00.142443+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T17:25:44.976362+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui started “Sami the Shark Learns About Senses” as a long video: best waiting cartoon topic (score 0.68 = interest 0.80, confidence 0.60, competition unknown)."
-  },
-  {
-   "at": "2026-12-24T17:18:47.700466+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik moved Sana Pervaiz off Voice & Subtitles: team idle for 30+ min with 2 workers; keeping 1."
-  },
-  {
-   "at": "2026-12-24T17:18:16.973104+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
