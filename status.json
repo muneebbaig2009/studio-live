@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:45:53+00:00",
+ "updated_at": "2026-12-24T15:51:21+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -30,7 +30,7 @@
    }
   ]
  },
- "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (0 ready now).",
+ "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (1 ready now).",
  "people": {
   "ceo": "Mirza Muneeb Baig",
   "hr": "Zainab Malik"
@@ -39,7 +39,7 @@
   {
    "name": "Science explainers",
    "manager": "Hamza Qureshi",
-   "in_production": 1,
+   "in_production": 2,
    "ready": 0,
    "shelf": []
   },
@@ -53,9 +53,11 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 3,
-   "ready": 0,
-   "shelf": []
+   "in_production": 2,
+   "ready": 1,
+   "shelf": [
+    "Sky the Raindrop Learns About Clouds"
+   ]
   }
  ],
  "teams": [
@@ -67,9 +69,14 @@
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 28,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "research",
+      "message": "Drafting claims from 8 sources",
+      "progress": 0.3
+     }
     }
    ]
   },
@@ -140,8 +147,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "voiceover",
-      "message": "Narrating scene 1 of 9",
-      "progress": 0.02
+      "message": "Narrating scene 3 of 9",
+      "progress": 0.227
      }
     }
    ]
@@ -159,8 +166,8 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "render",
-      "message": "Animating scene 9 of 13 (cartoon, 18 s)",
-      "progress": 0.522
+      "message": "Animating scene 10 of 13 (cartoon, 12 s)",
+      "progress": 0.584
      }
     },
     {
@@ -189,14 +196,14 @@
    "name": "SEO & Publishing",
    "mission": "Writes titles and descriptions, and handles YouTube uploads.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Hira Sheikh",
      "status": "working",
-     "jobs_completed": 51,
+     "jobs_completed": 52,
      "work": {
-      "title": "Sky the Raindrop Learns About Clouds",
+      "title": "On This Day, 24 December 1826: United States Military Academy",
       "stage": "seo",
       "message": "Writing title, description and tags",
       "progress": 0.2
@@ -222,54 +229,54 @@
  "failed_24h": 13,
  "decisions": [
   {
-   "at": "2026-12-24T15:45:18.958136+00:00",
+   "at": "2026-12-24T15:51:21.603036+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
   },
   {
-   "at": "2026-12-24T15:45:03.019762+00:00",
-   "actor": "Saima Javed",
-   "summary": "Final video review for “On This Day, 24 December 1826: United States Military Academy” approved: Quality control passed (2 warning(s))."
+   "at": "2026-12-24T15:51:17.330801+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-24T15:42:46.544360+00:00",
+   "at": "2026-12-24T15:51:17.282635+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T15:51:17.039210+00:00",
+   "actor": "Mirza Muneeb Baig",
+   "summary": "The CEO is holding 1 recommended video(s); next up “Sky the Raindrop Learns About Clouds” (Short, score 0.69). Waiting for tomorrow's upload slots (today's 4 are used)."
+  },
+  {
+   "at": "2026-12-24T15:51:16.602290+00:00",
    "actor": "Areeba Siddiqui",
-   "summary": "Final video review for “Sky the Raindrop Learns About Clouds” approved: Quality control passed (1 warning(s))."
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
   },
   {
-   "at": "2026-12-24T15:40:57.349495+00:00",
+   "at": "2026-12-24T15:50:22.685729+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "summary": "Compute is fine: all teams may start work."
   },
   {
-   "at": "2026-12-24T15:38:39.861832+00:00",
+   "at": "2026-12-24T15:49:37.588153+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "summary": "Paused new work for Voice & Subtitles, Animation & Assembly, Quality Control: CPU at 92.7% is above 92%. Running jobs continue."
   },
   {
-   "at": "2026-12-24T15:33:59.506412+00:00",
+   "at": "2026-12-24T15:47:09.208179+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "summary": "Hamza Qureshi started “What Would Happen if the Earth Stopped Spinning?” as a Short: best waiting science topic (score 0.70 = interest 1.00, confidence 0.35, competition unknown)."
   },
   {
-   "at": "2026-12-24T15:33:43.820602+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "at": "2026-12-24T15:47:07.096455+00:00",
+   "actor": "Mirza Muneeb Baig",
+   "summary": "The CEO is holding 1 recommended video(s); next up “Sky the Raindrop Learns About Clouds” (Short, score 0.69). Waiting for tomorrow's upload slots (today's 4 are used)."
   },
   {
-   "at": "2026-12-24T15:33:11.466050+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:31:37.107721+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:27:37.803835+00:00",
+   "at": "2026-12-24T15:47:03.179205+00:00",
    "actor": "Areeba Siddiqui",
-   "summary": "Script approval for “Finn the Fish Learns to Swim” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 64s for a 60s target (×1.07)."
+   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
   }
  ],
  "lessons": {
