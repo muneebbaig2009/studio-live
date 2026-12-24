@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:17:23+00:00",
+ "updated_at": "2026-12-24T17:22:29+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -30,7 +30,7 @@
    }
   ]
  },
- "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (2 ready now).",
+ "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (3 ready now).",
  "people": {
   "ceo": "Mirza Muneeb Baig",
   "hr": "Zainab Malik"
@@ -39,7 +39,7 @@
   {
    "name": "Science explainers",
    "manager": "Hamza Qureshi",
-   "in_production": 1,
+   "in_production": 2,
    "ready": 0,
    "shelf": []
   },
@@ -55,10 +55,11 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 3,
-   "ready": 1,
+   "in_production": 2,
+   "ready": 2,
    "shelf": [
-    "Sky the Raindrop Learns About Clouds"
+    "Sky the Raindrop Learns About Clouds",
+    "Finn the Fish Learns to Swim"
    ]
   }
  ],
@@ -67,7 +68,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -82,8 +83,8 @@
      "work": {
       "title": "On This Day, 25 December 800: Rome",
       "stage": "research",
-      "message": "Drafting claims from 8 sources",
-      "progress": 0.3
+      "message": "Verifying claims (batch 1 of 3)",
+      "progress": 0.4
      }
     }
    ]
@@ -106,13 +107,18 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 41,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "storyboard",
+      "message": "Planning scenes 1–4 of 9",
+      "progress": 0.05
+     }
     }
    ]
   },
@@ -140,12 +146,6 @@
      "name": "Bilal Chaudhry",
      "status": "idle",
      "jobs_completed": 46,
-     "work": null
-    },
-    {
-     "name": "Sana Pervaiz",
-     "status": "idle",
-     "jobs_completed": 4,
      "work": null
     }
    ]
@@ -197,14 +197,9 @@
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "working",
-     "jobs_completed": 53,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "seo",
-      "message": "Writing title, description and tags",
-      "progress": 0.2
-     }
+     "status": "idle",
+     "jobs_completed": 54,
+     "work": null
     }
    ]
   },
@@ -225,6 +220,26 @@
  ],
  "failed_24h": 15,
  "decisions": [
+  {
+   "at": "2026-12-24T17:18:47.700466+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik moved Sana Pervaiz off Voice & Subtitles: team idle for 30+ min with 2 workers; keeping 1."
+  },
+  {
+   "at": "2026-12-24T17:18:16.973104+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T17:18:01.823209+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Hamza Qureshi started “Magnetic Marvels: Antiferromagnetic Thin Films” as a long video: best waiting science topic (score 0.65 = interest 0.80, confidence 0.50, competition unknown)."
+  },
+  {
+   "at": "2026-12-24T17:18:01.505806+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
+  },
   {
    "at": "2026-12-24T17:16:11.895682+00:00",
    "actor": "Hamza Qureshi",
@@ -254,26 +269,6 @@
    "at": "2026-12-24T17:15:55.735689+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 2 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T17:15:55.657666+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T17:15:55.651220+00:00",
-   "actor": "Saima Javed",
-   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
-  },
-  {
-   "at": "2026-12-24T17:15:55.603651+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Script approval for “What Would Happen if the Earth Stopped Spinning?” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 73s for a 55s target (×1.33)."
-  },
-  {
-   "at": "2026-12-24T17:12:03.550312+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
