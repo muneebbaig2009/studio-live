@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:32:40+00:00",
+ "updated_at": "2026-12-24T17:37:46+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -83,8 +83,8 @@
      "work": {
       "title": "On This Day, 25 December 800: Rome",
       "stage": "research",
-      "message": "Verifying claims (batch 2 of 3)",
-      "progress": 0.55
+      "message": "Verifying claims (batch 3 of 3)",
+      "progress": 0.7
      }
     }
    ]
@@ -93,17 +93,17 @@
    "name": "Scriptwriting",
    "mission": "Turns verified research into narration.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Muneeb Ahmed",
      "status": "working",
-     "jobs_completed": 46,
+     "jobs_completed": 47,
      "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Adding a section to reach the length (+330 words)",
-      "progress": 0.9
+      "message": "Outlining the script",
+      "progress": 0.1
      }
     }
    ]
@@ -112,7 +112,7 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Fatima Raza",
@@ -144,14 +144,9 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "working",
-     "jobs_completed": 46,
-     "work": {
-      "title": "What Would Happen if the Earth Stopped Spinning?",
-      "stage": "voiceover",
-      "message": "",
-      "progress": 0.0
-     }
+     "status": "idle",
+     "jobs_completed": 47,
+     "work": null
     }
    ]
   },
@@ -169,9 +164,14 @@
     },
     {
      "name": "Hassan Mirza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 8,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "render",
+      "message": "Collecting 3D stickers for the cartoon",
+      "progress": 0.02
+     }
     }
    ]
   },
@@ -221,6 +221,11 @@
  "failed_24h": 16,
  "decisions": [
   {
+   "at": "2026-12-24T17:37:43.221235+00:00",
+   "actor": "Saima Javed",
+   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: 4 of 9 sections cite verified facts (coverage 0.44); length 213s for a 300s target (×0.71). Needs work. Already reworked once: accept…"
+  },
+  {
    "at": "2026-12-24T17:32:28.143169+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Scriptwriting: 1 job(s) waiting up to 50 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
@@ -264,11 +269,6 @@
    "at": "2026-12-24T17:16:11.895682+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T17:15:55.888770+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 6 already in production (limit 6)."
   }
  ],
  "lessons": {
