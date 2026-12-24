@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:51:21+00:00",
+ "updated_at": "2026-12-24T15:56:15+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -30,7 +30,7 @@
    }
   ]
  },
- "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (1 ready now).",
+ "plan": "Quota done. Shutting down once 4 finished videos wait for tomorrow (2 ready now).",
  "people": {
   "ceo": "Mirza Muneeb Baig",
   "hr": "Zainab Malik"
@@ -46,14 +46,16 @@
   {
    "name": "On this day in history",
    "manager": "Saima Javed",
-   "in_production": 2,
-   "ready": 0,
-   "shelf": []
+   "in_production": 1,
+   "ready": 1,
+   "shelf": [
+    "On This Day, 24 December 1826: United States Military Academy"
+   ]
   },
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 2,
+   "in_production": 3,
    "ready": 1,
    "shelf": [
     "Sky the Raindrop Learns About Clouds"
@@ -65,14 +67,14 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
      "status": "working",
      "jobs_completed": 28,
      "work": {
-      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "title": "Leo the Lion Learns to Roar",
       "stage": "research",
       "message": "Drafting claims from 8 sources",
       "progress": 0.3
@@ -136,20 +138,20 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
-     "jobs_completed": 44,
-     "work": null
-    },
-    {
-     "name": "Sana Pervaiz",
      "status": "working",
-     "jobs_completed": 3,
+     "jobs_completed": 44,
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "voiceover",
-      "message": "Narrating scene 3 of 9",
-      "progress": 0.227
+      "message": "Narrating scene 5 of 9",
+      "progress": 0.433
      }
+    },
+    {
+     "name": "Sana Pervaiz",
+     "status": "idle",
+     "jobs_completed": 3,
+     "work": null
     }
    ]
   },
@@ -166,8 +168,8 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "render",
-      "message": "Animating scene 10 of 13 (cartoon, 12 s)",
-      "progress": 0.584
+      "message": "Animating scene 11 of 13 (cartoon, 13 s)",
+      "progress": 0.645
      }
     },
     {
@@ -200,14 +202,9 @@
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "working",
-     "jobs_completed": 52,
-     "work": {
-      "title": "On This Day, 24 December 1826: United States Military Academy",
-      "stage": "seo",
-      "message": "Writing title, description and tags",
-      "progress": 0.2
-     }
+     "status": "idle",
+     "jobs_completed": 53,
+     "work": null
     }
    ]
   },
@@ -228,6 +225,26 @@
  ],
  "failed_24h": 13,
  "decisions": [
+  {
+   "at": "2026-12-24T15:52:37.932784+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:52:22.767943+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:52:07.684195+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui started “Leo the Lion Learns to Roar” as a long video: best waiting cartoon topic (score 0.68 = interest 0.80, confidence 0.60, competition unknown)."
+  },
+  {
+   "at": "2026-12-24T15:52:07.594847+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed recommends “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80) for 24 December to the CEO: quality 0.97, expected reach 0.76."
+  },
   {
    "at": "2026-12-24T15:51:21.603036+00:00",
    "actor": "Hamza Qureshi",
@@ -257,26 +274,6 @@
    "at": "2026-12-24T15:50:22.685729+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Compute is fine: all teams may start work."
-  },
-  {
-   "at": "2026-12-24T15:49:37.588153+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Paused new work for Voice & Subtitles, Animation & Assembly, Quality Control: CPU at 92.7% is above 92%. Running jobs continue."
-  },
-  {
-   "at": "2026-12-24T15:47:09.208179+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Hamza Qureshi started “What Would Happen if the Earth Stopped Spinning?” as a Short: best waiting science topic (score 0.70 = interest 1.00, confidence 0.35, competition unknown)."
-  },
-  {
-   "at": "2026-12-24T15:47:07.096455+00:00",
-   "actor": "Mirza Muneeb Baig",
-   "summary": "The CEO is holding 1 recommended video(s); next up “Sky the Raindrop Learns About Clouds” (Short, score 0.69). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T15:47:03.179205+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
   }
  ],
  "lessons": {
