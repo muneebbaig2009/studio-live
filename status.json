@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:05:04+00:00",
+ "updated_at": "2026-12-24T15:09:59+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -141,13 +141,18 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 4,
+   "waiting": 3,
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 41,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "voiceover",
+      "message": "",
+      "progress": 0.0
+     }
     },
     {
      "name": "Sana Pervaiz",
@@ -165,14 +170,9 @@
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "working",
-     "jobs_completed": 38,
-     "work": {
-      "title": "How Does a Refrigerator Work?",
-      "stage": "render",
-      "message": "Animating scene 10 of 10 (cartoon, 13 s)",
-      "progress": 0.75
-     }
+     "status": "idle",
+     "jobs_completed": 39,
+     "work": null
     },
     {
      "name": "Hassan Mirza",
@@ -181,8 +181,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 23 of 27 (cartoon, 14 s)",
-      "progress": 0.682
+      "message": "Animating scene 25 of 27 (cartoon, 13 s)",
+      "progress": 0.741
      }
     }
    ]
@@ -191,7 +191,7 @@
    "name": "Quality Control",
    "mission": "Checks audio, video, captions and facts before release.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Usman Tariq",
@@ -232,6 +232,11 @@
  ],
  "failed_24h": 10,
  "decisions": [
+  {
+   "at": "2026-12-24T15:09:44.469408+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:03:39.883385+00:00",
    "actor": "Zainab Malik",
@@ -276,11 +281,6 @@
    "at": "2026-12-24T14:30:22.195776+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T14:29:50.895389+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 24 December 1826: United States Military Academy” failed at Quality control; re-running it from Storyboard (retry 2)."
   }
  ],
  "lessons": {
