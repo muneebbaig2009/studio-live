@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:00:03+00:00",
+ "updated_at": "2026-12-24T15:05:04+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -97,7 +97,7 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Fatima Raza",
@@ -106,8 +106,19 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "storyboard",
-      "message": "Planning scenes 5–8 of 9",
-      "progress": 0.333
+      "message": "Planning scenes 9–9 of 9",
+      "progress": 0.617
+     }
+    },
+    {
+     "name": "Ahmed Farooq",
+     "status": "working",
+     "jobs_completed": 0,
+     "work": {
+      "title": "Sun the Robot Learns About Solar Energy",
+      "stage": "storyboard",
+      "message": "Planning scenes 2–14 of 24",
+      "progress": 0.05
      }
     }
    ]
@@ -159,8 +170,8 @@
      "work": {
       "title": "How Does a Refrigerator Work?",
       "stage": "render",
-      "message": "Animating scene 8 of 10 (cartoon, 15 s)",
-      "progress": 0.59
+      "message": "Animating scene 10 of 10 (cartoon, 13 s)",
+      "progress": 0.75
      }
     },
     {
@@ -170,8 +181,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 22 of 27 (cartoon, 11 s)",
-      "progress": 0.652
+      "message": "Animating scene 23 of 27 (cartoon, 14 s)",
+      "progress": 0.682
      }
     }
    ]
@@ -222,6 +233,16 @@
  "failed_24h": 10,
  "decisions": [
   {
+   "at": "2026-12-24T15:03:39.883385+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik hired Ahmed Farooq into Storyboard: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
+  },
+  {
+   "at": "2026-12-24T15:03:39.633959+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Storyboard is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
+  },
+  {
    "at": "2026-12-24T14:57:55.550665+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 8 already in production (limit 6)."
@@ -260,16 +281,6 @@
    "at": "2026-12-24T14:29:50.895389+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“On This Day, 24 December 1826: United States Military Academy” failed at Quality control; re-running it from Storyboard (retry 2)."
-  },
-  {
-   "at": "2026-12-24T14:28:07.924743+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T14:27:52.542662+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 8 already in production (limit 6)."
   }
  ],
  "lessons": {
