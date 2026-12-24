@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:49:47+00:00",
+ "updated_at": "2026-12-24T14:54:55+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -26,7 +26,7 @@
    {
     "title": "Unearthing the First Pots: A Step Back in Time",
     "public_at": "2026-12-24T14:50:00+00:00",
-    "url": null
+    "url": "https://youtu.be/MObdRKbv7OQ"
    }
   ]
  },
@@ -87,14 +87,9 @@
     },
     {
      "name": "Iqra Butt",
-     "status": "working",
-     "jobs_completed": 0,
-     "work": {
-      "title": "Sun the Robot Learns About Solar Energy",
-      "stage": "script",
-      "message": "Adding a section to reach the length (+394 words)",
-      "progress": 0.9
-     }
+     "status": "idle",
+     "jobs_completed": 1,
+     "work": null
     }
    ]
   },
@@ -102,7 +97,7 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Fatima Raza",
@@ -164,8 +159,8 @@
      "work": {
       "title": "How Does a Refrigerator Work?",
       "stage": "render",
-      "message": "Animating scene 5 of 10 (cartoon, 24 s)",
-      "progress": 0.35
+      "message": "Animating scene 7 of 10 (cartoon, 18 s)",
+      "progress": 0.51
      }
     },
     {
@@ -175,8 +170,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 18 of 27 (cartoon, 13 s)",
-      "progress": 0.534
+      "message": "Animating scene 21 of 27 (cartoon, 19 s)",
+      "progress": 0.623
      }
     }
    ]
@@ -227,6 +222,16 @@
  "failed_24h": 10,
  "decisions": [
   {
+   "at": "2026-12-24T14:53:43.397765+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T14:53:27.509695+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Script approval for “Sun the Robot Learns About Solar Energy” approved: 5 of 8 sections cite verified facts (coverage 0.62); length 423s for a 480s target (×0.88)."
+  },
+  {
    "at": "2026-12-24T14:42:46.258433+00:00",
    "actor": "Saima Javed",
    "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: 4 of 6 sections cite verified facts (coverage 0.67); length 166s for a 300s target (×0.55). Needs work. Already reworked once: accept…"
@@ -265,16 +270,6 @@
    "at": "2026-12-24T14:27:52.098970+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T14:27:36.601887+00:00",
-   "actor": "Saima Javed",
-   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” sent back for rework: 3 of 4 sections cite verified facts (coverage 0.75); length 60s for a 300s target (×0.2). Needs work."
-  },
-  {
-   "at": "2026-12-24T14:19:48.783311+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 25 December 1100: Baldwin I of Jerusalem” failed at Script; re-running it from Script (retry 1)."
   }
  ],
  "lessons": {
