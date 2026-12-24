@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:20:13+00:00",
+ "updated_at": "2026-12-24T15:25:21+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -53,7 +53,7 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 4,
+   "in_production": 2,
    "ready": 0,
    "shelf": []
   }
@@ -84,12 +84,6 @@
      "status": "idle",
      "jobs_completed": 43,
      "work": null
-    },
-    {
-     "name": "Iqra Butt",
-     "status": "idle",
-     "jobs_completed": 1,
-     "work": null
     }
    ]
   },
@@ -112,8 +106,8 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "storyboard",
-      "message": "Planning scenes 15–18 of 24",
-      "progress": 0.263
+      "message": "Planning scenes 19–22 of 24",
+      "progress": 0.475
      }
     }
    ]
@@ -136,19 +130,29 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 4,
+   "waiting": 2,
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 42,
-     "work": null
+     "work": {
+      "title": "Sky the Raindrop Learns About Clouds",
+      "stage": "voiceover",
+      "message": "Narrating scene 1 of 9",
+      "progress": 0.02
+     }
     },
     {
      "name": "Sana Pervaiz",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 2,
-     "work": null
+     "work": {
+      "title": "Why Do Leaves Change Colors in Autumn?",
+      "stage": "voiceover",
+      "message": "Narrating scene 5 of 13",
+      "progress": 0.306
+     }
     }
    ]
   },
@@ -160,14 +164,9 @@
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "working",
-     "jobs_completed": 39,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "render",
-      "message": "Animating scene 5 of 5 (cartoon, 9 s)",
-      "progress": 0.67
-     }
+     "status": "idle",
+     "jobs_completed": 40,
+     "work": null
     },
     {
      "name": "Hassan Mirza",
@@ -185,14 +184,9 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 26,
-     "work": {
-      "title": "Zee the Zebra Learns About Hydration",
-      "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
-     }
+     "work": null
     }
    ]
   },
@@ -225,8 +219,28 @@
    ]
   }
  ],
- "failed_24h": 11,
+ "failed_24h": 13,
  "decisions": [
+  {
+   "at": "2026-12-24T15:24:30.285321+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T15:24:30.245282+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T15:23:26.410523+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik moved Iqra Butt off Scriptwriting: team idle for 30+ min with 2 workers; keeping 1."
+  },
+  {
+   "at": "2026-12-24T15:21:17.924704+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:16:36.785714+00:00",
    "actor": "Hamza Qureshi",
@@ -256,31 +270,11 @@
    "at": "2026-12-24T15:09:44.469408+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:03:39.883385+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik hired Ahmed Farooq into Storyboard: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
-  },
-  {
-   "at": "2026-12-24T15:03:39.633959+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Storyboard is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
-  },
-  {
-   "at": "2026-12-24T14:57:55.550665+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 8 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T14:53:43.397765+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
   "facts": 1,
-  "length": 2,
-  "bubbles": 2
+  "length": 3,
+  "bubbles": 3
  }
 }
