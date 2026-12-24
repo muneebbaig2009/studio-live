@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:56:15+00:00",
+ "updated_at": "2026-12-24T16:01:16+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -67,7 +67,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -75,6 +75,17 @@
      "jobs_completed": 28,
      "work": {
       "title": "Leo the Lion Learns to Roar",
+      "stage": "research",
+      "message": "Verifying claims (batch 2 of 3)",
+      "progress": 0.55
+     }
+    },
+    {
+     "name": "Iqra Butt",
+     "status": "working",
+     "jobs_completed": 0,
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
       "stage": "research",
       "message": "Drafting claims from 8 sources",
       "progress": 0.3
@@ -143,8 +154,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "voiceover",
-      "message": "Narrating scene 5 of 9",
-      "progress": 0.433
+      "message": "Narrating scene 9 of 9",
+      "progress": 0.847
      }
     },
     {
@@ -168,8 +179,8 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "render",
-      "message": "Animating scene 11 of 13 (cartoon, 13 s)",
-      "progress": 0.645
+      "message": "Animating scene 13 of 13 (cartoon, 16 s)",
+      "progress": 0.768
      }
     },
     {
@@ -226,6 +237,16 @@
  "failed_24h": 13,
  "decisions": [
   {
+   "at": "2026-12-24T15:57:25.945779+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik hired Iqra Butt into Research & Fact-checking: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
+  },
+  {
+   "at": "2026-12-24T15:57:25.838441+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Research & Fact-checking is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
+  },
+  {
    "at": "2026-12-24T15:52:37.932784+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
@@ -264,16 +285,6 @@
    "at": "2026-12-24T15:51:17.039210+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 1 recommended video(s); next up “Sky the Raindrop Learns About Clouds” (Short, score 0.69). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T15:51:16.602290+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T15:50:22.685729+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Compute is fine: all teams may start work."
   }
  ],
  "lessons": {
