@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:08:22+00:00",
+ "updated_at": "2026-12-24T18:13:31+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -77,8 +77,8 @@
      "work": {
       "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
       "stage": "research",
-      "message": "Drafting claims from 8 sources",
-      "progress": 0.3
+      "message": "Verifying claims (batch 1 of 3)",
+      "progress": 0.4
      }
     },
     {
@@ -102,7 +102,7 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Adding a section to reach the length (+473 words)",
+      "message": "Adding a section to reach the length (+207 words)",
       "progress": 0.9
      }
     }
@@ -163,8 +163,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "render",
-      "message": "Animating scene 1 of 12 (cartoon, 13 s)",
-      "progress": 0.03
+      "message": "Animating scene 3 of 12 (cartoon, 20 s)",
+      "progress": 0.163
      }
     },
     {
