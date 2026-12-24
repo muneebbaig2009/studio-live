@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:30:30+00:00",
+ "updated_at": "2026-12-24T15:35:37+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -95,25 +95,15 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "working",
-     "jobs_completed": 40,
-     "work": {
-      "title": "Finn the Fish Learns to Swim",
-      "stage": "storyboard",
-      "message": "Planning scenes 3–5 of 7",
-      "progress": 0.05
-     }
+     "status": "idle",
+     "jobs_completed": 41,
+     "work": null
     },
     {
      "name": "Ahmed Farooq",
-     "status": "working",
-     "jobs_completed": 0,
-     "work": {
-      "title": "Sun the Robot Learns About Solar Energy",
-      "stage": "storyboard",
-      "message": "Planning scenes 19–22 of 24",
-      "progress": 0.475
-     }
+     "status": "idle",
+     "jobs_completed": 1,
+     "work": null
     }
    ]
   },
@@ -126,7 +116,7 @@
     {
      "name": "Jana Hussain",
      "status": "idle",
-     "jobs_completed": 48,
+     "jobs_completed": 50,
      "work": null
     }
    ]
@@ -135,29 +125,19 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 2,
+   "waiting": 3,
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "working",
-     "jobs_completed": 42,
-     "work": {
-      "title": "Sky the Raindrop Learns About Clouds",
-      "stage": "voiceover",
-      "message": "Narrating scene 8 of 9",
-      "progress": 0.743
-     }
+     "status": "idle",
+     "jobs_completed": 44,
+     "work": null
     },
     {
      "name": "Sana Pervaiz",
-     "status": "working",
-     "jobs_completed": 2,
-     "work": {
-      "title": "Why Do Leaves Change Colors in Autumn?",
-      "stage": "voiceover",
-      "message": "Narrating scene 10 of 13",
-      "progress": 0.664
-     }
+     "status": "idle",
+     "jobs_completed": 3,
+     "work": null
     }
    ]
   },
@@ -165,19 +145,29 @@
    "name": "Animation & Assembly",
    "mission": "Animates scenes and assembles the final video.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 40,
-     "work": null
+     "work": {
+      "title": "Why Do Leaves Change Colors in Autumn?",
+      "stage": "render",
+      "message": "Collecting 3D stickers for the cartoon",
+      "progress": 0.02
+     }
     },
     {
      "name": "Hassan Mirza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 4,
-     "work": null
+     "work": {
+      "title": "Sky the Raindrop Learns About Clouds",
+      "stage": "render",
+      "message": "Animating scene 5 of 9 (cartoon, 14 s)",
+      "progress": 0.386
+     }
     }
    ]
   },
@@ -227,6 +217,26 @@
  "failed_24h": 13,
  "decisions": [
   {
+   "at": "2026-12-24T15:33:59.506412+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:33:43.820602+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:33:11.466050+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:31:37.107721+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
    "at": "2026-12-24T15:27:37.803835+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Script approval for “Finn the Fish Learns to Swim” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 64s for a 60s target (×1.07)."
@@ -255,26 +265,6 @@
    "at": "2026-12-24T15:23:26.410523+00:00",
    "actor": "Zainab Malik",
    "summary": "Zainab Malik moved Iqra Butt off Scriptwriting: team idle for 30+ min with 2 workers; keeping 1."
-  },
-  {
-   "at": "2026-12-24T15:21:17.924704+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:16:36.785714+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 7 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T15:16:36.730204+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T15:15:50.648878+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
