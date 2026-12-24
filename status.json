@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:36:35+00:00",
+ "updated_at": "2026-12-24T16:41:36+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -76,8 +76,8 @@
      "work": {
       "title": "On This Day, 25 December 800: Rome",
       "stage": "research",
-      "message": "Planning searches",
-      "progress": 0.03
+      "message": "Drafting claims from 8 sources",
+      "progress": 0.3
      }
     },
     {
@@ -92,7 +92,7 @@
    "name": "Scriptwriting",
    "mission": "Turns verified research into narration.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 2,
    "workers": [
     {
      "name": "Muneeb Ahmed",
@@ -101,8 +101,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Editing the section 5",
-      "progress": 0.933
+      "message": "Adding a section to reach the length (+1009 words)",
+      "progress": 0.9
      }
     }
    ]
@@ -154,8 +154,8 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "voiceover",
-      "message": "Narrating scene 16 of 24",
-      "progress": 0.601
+      "message": "Narrating scene 20 of 24",
+      "progress": 0.756
      }
     }
    ]
@@ -164,13 +164,18 @@
    "name": "Animation & Assembly",
    "mission": "Animates scenes and assembles the final video.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 41,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "render",
+      "message": "Collecting 3D stickers for the cartoon",
+      "progress": 0.02
+     }
     },
     {
      "name": "Hassan Mirza",
@@ -188,14 +193,9 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 28,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "quality",
-      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
-      "progress": 0.68
-     }
+     "work": null
     }
    ]
   },
@@ -228,8 +228,18 @@
    ]
   }
  ],
- "failed_24h": 14,
+ "failed_24h": 15,
  "decisions": [
+  {
+   "at": "2026-12-24T16:41:08.087592+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T16:40:51.123865+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 25 December 1100: Baldwin I of Jerusalem” failed at Quality control; re-running it from Script (retry 1)."
+  },
   {
    "at": "2026-12-24T16:36:23.209706+00:00",
    "actor": "Hamza Qureshi",
@@ -269,21 +279,11 @@
    "at": "2026-12-24T16:21:29.963375+00:00",
    "actor": "Mirza Muneeb Baig",
    "summary": "The CEO is holding 2 recommended video(s); next up “On This Day, 24 December 1826: United States Military Academy” (Short, score 0.80). Waiting for tomorrow's upload slots (today's 4 are used)."
-  },
-  {
-   "at": "2026-12-24T16:21:29.617273+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Areeba Siddiqui recommends “Sky the Raindrop Learns About Clouds” (Short, score 0.69) to the CEO: quality 1.00, expected reach 0.47."
-  },
-  {
-   "at": "2026-12-24T16:18:19.104580+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
-  "facts": 1,
-  "length": 3,
+  "facts": 2,
+  "length": 4,
   "bubbles": 4
  }
 }
