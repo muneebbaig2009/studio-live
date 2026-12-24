@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:25:21+00:00",
+ "updated_at": "2026-12-24T15:30:30+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -53,7 +53,7 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 2,
+   "in_production": 3,
    "ready": 0,
    "shelf": []
   }
@@ -82,7 +82,7 @@
     {
      "name": "Muneeb Ahmed",
      "status": "idle",
-     "jobs_completed": 43,
+     "jobs_completed": 44,
      "work": null
     }
    ]
@@ -95,9 +95,14 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 40,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "storyboard",
+      "message": "Planning scenes 3–5 of 7",
+      "progress": 0.05
+     }
     },
     {
      "name": "Ahmed Farooq",
@@ -139,8 +144,8 @@
      "work": {
       "title": "Sky the Raindrop Learns About Clouds",
       "stage": "voiceover",
-      "message": "Narrating scene 1 of 9",
-      "progress": 0.02
+      "message": "Narrating scene 8 of 9",
+      "progress": 0.743
      }
     },
     {
@@ -150,8 +155,8 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "voiceover",
-      "message": "Narrating scene 5 of 13",
-      "progress": 0.306
+      "message": "Narrating scene 10 of 13",
+      "progress": 0.664
      }
     }
    ]
@@ -222,6 +227,21 @@
  "failed_24h": 13,
  "decisions": [
   {
+   "at": "2026-12-24T15:27:37.803835+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Script approval for “Finn the Fish Learns to Swim” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 64s for a 60s target (×1.07)."
+  },
+  {
+   "at": "2026-12-24T15:25:32.773213+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Finn the Fish Learns to Swim” failed at Quality control; re-running it from Script (retry 1)."
+  },
+  {
+   "at": "2026-12-24T15:25:31.886445+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Voice & Subtitles: 2 job(s) waiting up to 55 min. The team is at its maximum of 2 workers."
+  },
+  {
    "at": "2026-12-24T15:24:30.285321+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 6 already in production (limit 6)."
@@ -253,21 +273,6 @@
   },
   {
    "at": "2026-12-24T15:15:50.648878+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:13:45.206981+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:13:29.062236+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T15:09:44.469408+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
