@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:48:03+00:00",
+ "updated_at": "2026-12-24T17:53:10+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -97,8 +97,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Outlining the script",
-      "progress": 0.1
+      "message": "Writing section 3 of 5: Cycling for Health",
+      "progress": 0.45
      }
     }
    ]
@@ -164,14 +164,9 @@
     },
     {
      "name": "Hassan Mirza",
-     "status": "working",
-     "jobs_completed": 8,
-     "work": {
-      "title": "What Would Happen if the Earth Stopped Spinning?",
-      "stage": "render",
-      "message": "Animating scene 9 of 9 (cartoon, 9 s)",
-      "progress": 0.741
-     }
+     "status": "idle",
+     "jobs_completed": 9,
+     "work": null
     }
    ]
   },
@@ -183,9 +178,14 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 29,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "quality",
+      "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
+      "progress": 0.68
+     }
     }
    ]
   },
@@ -220,6 +220,11 @@
  ],
  "failed_24h": 16,
  "decisions": [
+  {
+   "at": "2026-12-24T17:48:13.241331+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Areeba Siddiqui recommends “Finn the Fish Learns to Swim” (Short, score 0.66) to the CEO: quality 0.97, expected reach 0.41."
+  },
   {
    "at": "2026-12-24T17:46:01.506247+00:00",
    "actor": "Hamza Qureshi",
@@ -264,11 +269,6 @@
    "at": "2026-12-24T17:40:35.740351+00:00",
    "actor": "Saima Javed",
    "summary": "Research review for “On This Day, 25 December 800: Rome” approved: 8 of 10 claims verified against their sources (1 partly; support score 0.85)."
-  },
-  {
-   "at": "2026-12-24T17:37:58.786929+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
