@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:46:44+00:00",
+ "updated_at": "2026-12-24T16:51:51+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -71,20 +71,20 @@
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 29,
-     "work": {
-      "title": "On This Day, 25 December 800: Rome",
-      "stage": "research",
-      "message": "Drafting claims from 8 sources",
-      "progress": 0.3
-     }
+     "work": null
     },
     {
      "name": "Iqra Butt",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 1,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 800: Rome",
+      "stage": "research",
+      "message": "Planning searches",
+      "progress": 0.03
+     }
     }
    ]
   },
@@ -149,14 +149,9 @@
     },
     {
      "name": "Sana Pervaiz",
-     "status": "working",
-     "jobs_completed": 3,
-     "work": {
-      "title": "Sun the Robot Learns About Solar Energy",
-      "stage": "voiceover",
-      "message": "Narrating scene 23 of 24",
-      "progress": 0.873
-     }
+     "status": "idle",
+     "jobs_completed": 4,
+     "work": null
     }
    ]
   },
@@ -171,17 +166,22 @@
      "status": "working",
      "jobs_completed": 41,
      "work": {
-      "title": "Finn the Fish Learns to Swim",
+      "title": "Sun the Robot Learns About Solar Energy",
       "stage": "render",
-      "message": "Animating scene 2 of 7 (cartoon, 6 s)",
-      "progress": 0.144
+      "message": "Animating scene 2 of 24 (cartoon, 24 s)",
+      "progress": 0.063
      }
     },
     {
      "name": "Hassan Mirza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 7,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "render",
+      "message": "Animating scene 5 of 7 (cartoon, 10 s)",
+      "progress": 0.487
+     }
     }
    ]
   },
@@ -231,6 +231,11 @@
  "failed_24h": 15,
  "decisions": [
   {
+   "at": "2026-12-24T16:51:03.383868+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Scriptwriting: 2 job(s) waiting up to 10 min. They wait for the shared LLM engine (2/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
+  },
+  {
    "at": "2026-12-24T16:45:42.172540+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 6 already in production (limit 6)."
@@ -274,11 +279,6 @@
    "at": "2026-12-24T16:42:33.479073+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Script approval for “Leo the Lion Learns to Roar” sent back for rework: 5 of 6 sections cite verified facts (coverage 0.83); length 49s for a 480s target (×0.1). Needs work."
-  },
-  {
-   "at": "2026-12-24T16:41:08.087592+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
