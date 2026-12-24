@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:54:55+00:00",
+ "updated_at": "2026-12-24T15:00:03+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -106,8 +106,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "storyboard",
-      "message": "Planning scenes 1–4 of 9",
-      "progress": 0.05
+      "message": "Planning scenes 5–8 of 9",
+      "progress": 0.333
      }
     }
    ]
@@ -159,8 +159,8 @@
      "work": {
       "title": "How Does a Refrigerator Work?",
       "stage": "render",
-      "message": "Animating scene 7 of 10 (cartoon, 18 s)",
-      "progress": 0.51
+      "message": "Animating scene 8 of 10 (cartoon, 15 s)",
+      "progress": 0.59
      }
     },
     {
@@ -170,8 +170,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 21 of 27 (cartoon, 19 s)",
-      "progress": 0.623
+      "message": "Animating scene 22 of 27 (cartoon, 11 s)",
+      "progress": 0.652
      }
     }
    ]
@@ -222,6 +222,11 @@
  "failed_24h": 10,
  "decisions": [
   {
+   "at": "2026-12-24T14:57:55.550665+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 8 already in production (limit 6)."
+  },
+  {
    "at": "2026-12-24T14:53:43.397765+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
@@ -265,11 +270,6 @@
    "at": "2026-12-24T14:27:52.542662+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 8 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T14:27:52.098970+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
