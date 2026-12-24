@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:15:05+00:00",
+ "updated_at": "2026-12-24T15:20:13+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -39,7 +39,7 @@
   {
    "name": "Science explainers",
    "manager": "Hamza Qureshi",
-   "in_production": 2,
+   "in_production": 1,
    "ready": 0,
    "shelf": []
   },
@@ -156,24 +156,24 @@
    "name": "Animation & Assembly",
    "mission": "Animates scenes and assembles the final video.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 39,
-     "work": null
+     "work": {
+      "title": "Finn the Fish Learns to Swim",
+      "stage": "render",
+      "message": "Animating scene 5 of 5 (cartoon, 9 s)",
+      "progress": 0.67
+     }
     },
     {
      "name": "Hassan Mirza",
-     "status": "working",
-     "jobs_completed": 3,
-     "work": {
-      "title": "Zee the Zebra Learns About Hydration",
-      "stage": "render",
-      "message": "Assembling the final video",
-      "progress": 0.9
-     }
+     "status": "idle",
+     "jobs_completed": 4,
+     "work": null
     }
    ]
   },
@@ -188,7 +188,7 @@
      "status": "working",
      "jobs_completed": 26,
      "work": {
-      "title": "How Does a Refrigerator Work?",
+      "title": "Zee the Zebra Learns About Hydration",
       "stage": "quality",
       "message": "Watching it like a viewer: length, story, bubbles, characters, facts",
       "progress": 0.68
@@ -225,8 +225,23 @@
    ]
   }
  ],
- "failed_24h": 10,
+ "failed_24h": 11,
  "decisions": [
+  {
+   "at": "2026-12-24T15:16:36.785714+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 7 already in production (limit 6)."
+  },
+  {
+   "at": "2026-12-24T15:16:36.730204+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T15:15:50.648878+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:13:45.206981+00:00",
    "actor": "Hamza Qureshi",
@@ -261,26 +276,11 @@
    "at": "2026-12-24T14:53:43.397765+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-24T14:53:27.509695+00:00",
-   "actor": "Areeba Siddiqui",
-   "summary": "Script approval for “Sun the Robot Learns About Solar Energy” approved: 5 of 8 sections cite verified facts (coverage 0.62); length 423s for a 480s target (×0.88)."
-  },
-  {
-   "at": "2026-12-24T14:42:46.258433+00:00",
-   "actor": "Saima Javed",
-   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: 4 of 6 sections cite verified facts (coverage 0.67); length 166s for a 300s target (×0.55). Needs work. Already reworked once: accept…"
-  },
-  {
-   "at": "2026-12-24T14:37:49.219525+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik hired Iqra Butt into Scriptwriting: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
   }
  ],
  "lessons": {
   "facts": 1,
-  "length": 1,
+  "length": 2,
   "bubbles": 2
  }
 }
