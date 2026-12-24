@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:35:37+00:00",
+ "updated_at": "2026-12-24T15:40:44+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -145,7 +145,7 @@
    "name": "Animation & Assembly",
    "mission": "Animates scenes and assembles the final video.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Mahnoor Iqbal",
@@ -154,19 +154,19 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "render",
-      "message": "Collecting 3D stickers for the cartoon",
-      "progress": 0.02
+      "message": "Animating scene 6 of 13 (cartoon, 19 s)",
+      "progress": 0.338
      }
     },
     {
      "name": "Hassan Mirza",
      "status": "working",
-     "jobs_completed": 4,
+     "jobs_completed": 5,
      "work": {
-      "title": "Sky the Raindrop Learns About Clouds",
+      "title": "On This Day, 24 December 1826: United States Military Academy",
       "stage": "render",
-      "message": "Animating scene 5 of 9 (cartoon, 14 s)",
-      "progress": 0.386
+      "message": "Creating thumbnail",
+      "progress": 0.96
      }
     }
    ]
@@ -175,7 +175,7 @@
    "name": "Quality Control",
    "mission": "Checks audio, video, captions and facts before release.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Usman Tariq",
@@ -216,6 +216,11 @@
  ],
  "failed_24h": 13,
  "decisions": [
+  {
+   "at": "2026-12-24T15:38:39.861832+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:33:59.506412+00:00",
    "actor": "Hamza Qureshi",
@@ -260,11 +265,6 @@
    "at": "2026-12-24T15:24:30.245282+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T15:23:26.410523+00:00",
-   "actor": "Zainab Malik",
-   "summary": "Zainab Malik moved Iqra Butt off Scriptwriting: team idle for 30+ min with 2 workers; keeping 1."
   }
  ],
  "lessons": {
