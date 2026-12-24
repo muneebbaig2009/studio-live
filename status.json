@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:11:19+00:00",
+ "updated_at": "2026-12-24T16:16:28+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -101,8 +101,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Outlining the script",
-      "progress": 0.1
+      "message": "Writing section 5 of 5: Leo Learns to Roar",
+      "progress": 0.75
      }
     }
    ]
@@ -174,8 +174,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "render",
-      "message": "Animating scene 6 of 9 (cartoon, 15 s)",
-      "progress": 0.474
+      "message": "Animating scene 9 of 9 (cartoon, 13 s)",
+      "progress": 0.741
      }
     }
    ]
