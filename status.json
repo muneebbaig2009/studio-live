@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:06:11+00:00",
+ "updated_at": "2026-12-24T16:11:19+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -21,7 +21,7 @@
    {
     "title": "How Does Virtual Reality Work?",
     "public_at": "2026-12-24T16:10:00+00:00",
-    "url": null
+    "url": "https://youtu.be/PUKnQc7C-eU"
    },
    {
     "title": "Unearthing the First Pots: A Step Back in Time",
@@ -82,8 +82,8 @@
      "work": {
       "title": "What Would Happen if the Earth Stopped Spinning?",
       "stage": "research",
-      "message": "Drafting claims from 8 sources",
-      "progress": 0.3
+      "message": "Verifying claims (batch 1 of 3)",
+      "progress": 0.4
      }
     }
    ]
@@ -174,8 +174,8 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "render",
-      "message": "Animating scene 3 of 9 (cartoon, 18 s)",
-      "progress": 0.208
+      "message": "Animating scene 6 of 9 (cartoon, 15 s)",
+      "progress": 0.474
      }
     }
    ]
