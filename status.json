@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:26:48+00:00",
+ "updated_at": "2026-12-24T16:31:40+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -82,8 +82,8 @@
      "work": {
       "title": "What Would Happen if the Earth Stopped Spinning?",
       "stage": "research",
-      "message": "Verifying claims (batch 1 of 3)",
-      "progress": 0.4
+      "message": "Verifying claims (batch 2 of 3)",
+      "progress": 0.55
      }
     }
    ]
@@ -101,8 +101,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Editing the section 4",
-      "progress": 0.927
+      "message": "Editing the section 5",
+      "progress": 0.933
      }
     }
    ]
@@ -154,8 +154,8 @@
      "work": {
       "title": "Sun the Robot Learns About Solar Energy",
       "stage": "voiceover",
-      "message": "Narrating scene 7 of 24",
-      "progress": 0.253
+      "message": "Narrating scene 12 of 24",
+      "progress": 0.446
      }
     }
    ]
