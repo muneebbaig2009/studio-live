@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:40:44+00:00",
+ "updated_at": "2026-12-24T15:45:53+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -125,7 +125,7 @@
    "name": "Voice & Subtitles",
    "mission": "Records the narration and times the subtitles.",
    "paused": false,
-   "waiting": 3,
+   "waiting": 2,
    "workers": [
     {
      "name": "Bilal Chaudhry",
@@ -135,9 +135,14 @@
     },
     {
      "name": "Sana Pervaiz",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 3,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "voiceover",
+      "message": "Narrating scene 1 of 9",
+      "progress": 0.02
+     }
     }
    ]
   },
@@ -154,20 +159,15 @@
      "work": {
       "title": "Why Do Leaves Change Colors in Autumn?",
       "stage": "render",
-      "message": "Animating scene 6 of 13 (cartoon, 19 s)",
-      "progress": 0.338
+      "message": "Animating scene 9 of 13 (cartoon, 18 s)",
+      "progress": 0.522
      }
     },
     {
      "name": "Hassan Mirza",
-     "status": "working",
-     "jobs_completed": 5,
-     "work": {
-      "title": "On This Day, 24 December 1826: United States Military Academy",
-      "stage": "render",
-      "message": "Creating thumbnail",
-      "progress": 0.96
-     }
+     "status": "idle",
+     "jobs_completed": 6,
+     "work": null
     }
    ]
   },
@@ -175,12 +175,12 @@
    "name": "Quality Control",
    "mission": "Checks audio, video, captions and facts before release.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Usman Tariq",
      "status": "idle",
-     "jobs_completed": 26,
+     "jobs_completed": 28,
      "work": null
     }
    ]
@@ -189,13 +189,18 @@
    "name": "SEO & Publishing",
    "mission": "Writes titles and descriptions, and handles YouTube uploads.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 51,
-     "work": null
+     "work": {
+      "title": "Sky the Raindrop Learns About Clouds",
+      "stage": "seo",
+      "message": "Writing title, description and tags",
+      "progress": 0.2
+     }
     }
    ]
   },
@@ -216,6 +221,26 @@
  ],
  "failed_24h": 13,
  "decisions": [
+  {
+   "at": "2026-12-24T15:45:18.958136+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-24T15:45:03.019762+00:00",
+   "actor": "Saima Javed",
+   "summary": "Final video review for “On This Day, 24 December 1826: United States Military Academy” approved: Quality control passed (2 warning(s))."
+  },
+  {
+   "at": "2026-12-24T15:42:46.544360+00:00",
+   "actor": "Areeba Siddiqui",
+   "summary": "Final video review for “Sky the Raindrop Learns About Clouds” approved: Quality control passed (1 warning(s))."
+  },
+  {
+   "at": "2026-12-24T15:40:57.349495+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
   {
    "at": "2026-12-24T15:38:39.861832+00:00",
    "actor": "Hamza Qureshi",
@@ -245,26 +270,6 @@
    "at": "2026-12-24T15:27:37.803835+00:00",
    "actor": "Areeba Siddiqui",
    "summary": "Script approval for “Finn the Fish Learns to Swim” approved: 1 of 1 sections cite verified facts (coverage 1.00); length 64s for a 60s target (×1.07)."
-  },
-  {
-   "at": "2026-12-24T15:25:32.773213+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Finn the Fish Learns to Swim” failed at Quality control; re-running it from Script (retry 1)."
-  },
-  {
-   "at": "2026-12-24T15:25:31.886445+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Voice & Subtitles: 2 job(s) waiting up to 55 min. The team is at its maximum of 2 workers."
-  },
-  {
-   "at": "2026-12-24T15:24:30.285321+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 6 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T15:24:30.245282+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
