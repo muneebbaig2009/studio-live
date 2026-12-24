@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:03:13+00:00",
+ "updated_at": "2026-12-24T18:08:22+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -102,8 +102,8 @@
      "work": {
       "title": "Leo the Lion Learns to Roar",
       "stage": "script",
-      "message": "Editing the section 5",
-      "progress": 0.933
+      "message": "Adding a section to reach the length (+473 words)",
+      "progress": 0.9
      }
     }
    ]
@@ -144,14 +144,9 @@
    "workers": [
     {
      "name": "Bilal Chaudhry",
-     "status": "working",
-     "jobs_completed": 47,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "voiceover",
-      "message": "Narrating scene 8 of 12",
-      "progress": 0.563
-     }
+     "status": "idle",
+     "jobs_completed": 48,
+     "work": null
     }
    ]
   },
@@ -163,9 +158,14 @@
    "workers": [
     {
      "name": "Mahnoor Iqbal",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 42,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "render",
+      "message": "Animating scene 1 of 12 (cartoon, 13 s)",
+      "progress": 0.03
+     }
     },
     {
      "name": "Hassan Mirza",
