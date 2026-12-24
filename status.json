@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:34:27+00:00",
+ "updated_at": "2026-12-24T14:39:26+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -77,7 +77,7 @@
    "name": "Scriptwriting",
    "mission": "Turns verified research into narration.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Muneeb Ahmed",
@@ -86,8 +86,19 @@
      "work": {
       "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
       "stage": "script",
-      "message": "Writing section 3 of 3: Expanding the Kingdom",
-      "progress": 0.65
+      "message": "Adding a section to reach the length (+431 words)",
+      "progress": 0.9
+     }
+    },
+    {
+     "name": "Iqra Butt",
+     "status": "working",
+     "jobs_completed": 0,
+     "work": {
+      "title": "Sun the Robot Learns About Solar Energy",
+      "stage": "script",
+      "message": "Adding a section to reach the length (+626 words)",
+      "progress": 0.9
      }
     }
    ]
@@ -153,8 +164,8 @@
      "work": {
       "title": "How Does a Refrigerator Work?",
       "stage": "render",
-      "message": "Animating scene 2 of 10 (cartoon, 29 s)",
-      "progress": 0.11
+      "message": "Animating scene 4 of 10 (cartoon, 24 s)",
+      "progress": 0.27
      }
     },
     {
@@ -164,8 +175,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 13 of 27 (cartoon, 14 s)",
-      "progress": 0.386
+      "message": "Animating scene 15 of 27 (cartoon, 16 s)",
+      "progress": 0.445
      }
     }
    ]
@@ -216,6 +227,16 @@
  "failed_24h": 10,
  "decisions": [
   {
+   "at": "2026-12-24T14:37:49.219525+00:00",
+   "actor": "Zainab Malik",
+   "summary": "Zainab Malik hired Iqra Butt into Scriptwriting: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
+  },
+  {
+   "at": "2026-12-24T14:37:49.104194+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Scriptwriting is blocked: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot. Asked HR for one more worker."
+  },
+  {
    "at": "2026-12-24T14:30:22.195776+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
@@ -254,16 +275,6 @@
    "at": "2026-12-24T14:14:37.920212+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T14:11:43.789092+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 6 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T14:11:41.959425+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sky the Raindrop Learns About Clouds” failed at Quality control again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
