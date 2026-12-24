@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:39:26+00:00",
+ "updated_at": "2026-12-24T14:44:35+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -81,14 +81,9 @@
    "workers": [
     {
      "name": "Muneeb Ahmed",
-     "status": "working",
-     "jobs_completed": 42,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "script",
-      "message": "Adding a section to reach the length (+431 words)",
-      "progress": 0.9
-     }
+     "status": "idle",
+     "jobs_completed": 43,
+     "work": null
     },
     {
      "name": "Iqra Butt",
@@ -111,9 +106,14 @@
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 39,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "storyboard",
+      "message": "Planning scenes 1–4 of 9",
+      "progress": 0.05
+     }
     }
    ]
   },
@@ -164,8 +164,8 @@
      "work": {
       "title": "How Does a Refrigerator Work?",
       "stage": "render",
-      "message": "Animating scene 4 of 10 (cartoon, 24 s)",
-      "progress": 0.27
+      "message": "Animating scene 5 of 10 (cartoon, 24 s)",
+      "progress": 0.35
      }
     },
     {
@@ -175,8 +175,8 @@
      "work": {
       "title": "Zee the Zebra Learns About Hydration",
       "stage": "render",
-      "message": "Animating scene 15 of 27 (cartoon, 16 s)",
-      "progress": 0.445
+      "message": "Animating scene 17 of 27 (cartoon, 3 s)",
+      "progress": 0.504
      }
     }
    ]
@@ -227,6 +227,11 @@
  "failed_24h": 10,
  "decisions": [
   {
+   "at": "2026-12-24T14:42:46.258433+00:00",
+   "actor": "Saima Javed",
+   "summary": "Script approval for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: 4 of 6 sections cite verified facts (coverage 0.67); length 166s for a 300s target (×0.55). Needs work. Already reworked once: accept…"
+  },
+  {
    "at": "2026-12-24T14:37:49.219525+00:00",
    "actor": "Zainab Malik",
    "summary": "Zainab Malik hired Iqra Butt into Scriptwriting: 1 job(s) waiting up to 10 min, all 1 worker(s) busy, and the machine has a free slot."
@@ -270,11 +275,6 @@
    "at": "2026-12-24T14:19:48.783311+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“On This Day, 25 December 1100: Baldwin I of Jerusalem” failed at Script; re-running it from Script (retry 1)."
-  },
-  {
-   "at": "2026-12-24T14:14:37.920212+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
