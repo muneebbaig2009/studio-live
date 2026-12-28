@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T11:04:14+00:00",
+ "updated_at": "2026-12-28T11:09:23+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -9,7 +9,7 @@
   "limit": 4,
   "videos": []
  },
- "plan": "",
+ "plan": "4 uploads left today; the studio shuts down after the last one.",
  "people": {
   "ceo": "Mirza Muneeb Baig",
   "hr": "Zainab Malik"
@@ -25,14 +25,14 @@
   {
    "name": "On this day in history",
    "manager": "Saima Javed",
-   "in_production": 2,
+   "in_production": 0,
    "ready": 0,
    "shelf": []
   },
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 1,
+   "in_production": 0,
    "ready": 0,
    "shelf": []
   }
@@ -42,7 +42,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 3,
+   "waiting": 0,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -76,18 +76,13 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Fatima Raza",
-     "status": "working",
-     "jobs_completed": 43,
-     "work": {
-      "title": "On This Day, 25 December 800: Rome",
-      "stage": "storyboard",
-      "message": "Planning scenes 1–4 of 7",
-      "progress": 0.05
-     }
+     "status": "idle",
+     "jobs_completed": 44,
+     "work": null
     }
    ]
   },
@@ -100,7 +95,7 @@
     {
      "name": "Jana Hussain",
      "status": "idle",
-     "jobs_completed": 52,
+     "jobs_completed": 53,
      "work": null
     }
    ]
@@ -114,7 +109,7 @@
     {
      "name": "Bilal Chaudhry",
      "status": "idle",
-     "jobs_completed": 48,
+     "jobs_completed": 49,
      "work": null
     }
    ]
@@ -128,7 +123,7 @@
     {
      "name": "Mahnoor Iqbal",
      "status": "idle",
-     "jobs_completed": 43,
+     "jobs_completed": 44,
      "work": null
     }
    ]
@@ -141,9 +136,14 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 30,
-     "work": null
+     "work": {
+      "title": "What Would Happen if the Earth Stopped Spinning?",
+      "stage": "quality",
+      "message": "Transcribing the narration with Whisper",
+      "progress": 0.7
+     }
     }
    ]
   },
@@ -155,14 +155,9 @@
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 56,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "seo",
-      "message": "Writing title, description and tags",
-      "progress": 0.2
-     }
+     "work": null
     }
    ]
   },
@@ -170,68 +165,68 @@
    "name": "Analytics & Insights",
    "mission": "Reads channel performance and finds what works.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Ali Rana",
      "status": "idle",
-     "jobs_completed": 8,
+     "jobs_completed": 9,
      "work": null
     }
    ]
   }
  ],
- "failed_24h": 3,
+ "failed_24h": 29,
  "decisions": [
   {
-   "at": "2026-12-28T11:04:12.354282+00:00",
+   "at": "2026-12-28T11:09:05.489659+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Vertical Green Façades: Urban Cooling Solutions” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-28T11:08:34.442816+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1845: Republic of Texas” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-28T11:08:34.221078+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   },
   {
-   "at": "2026-12-24T20:25:01.642264+00:00",
-   "actor": "Saima Javed",
-   "summary": "Final video review for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: Quality control passed (2 warning(s))."
+   "at": "2026-12-28T11:08:19.082868+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Vertical Green Façades: Urban Cooling Solutions” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
   },
   {
-   "at": "2026-12-24T20:25:00.363930+00:00",
+   "at": "2026-12-28T11:08:03.718100+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Storyboard: 2 job(s) waiting up to 117 min. They wait for the shared LLM engine (3/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
+   "summary": "“The Art of Daylight Optimization in High-Rise Buildings” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-24T20:24:44.151585+00:00",
+   "at": "2026-12-28T11:08:03.679499+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 6 already in production (limit 6)."
+   "summary": "“On This Day, 29 December 1860: French Navy” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-24T20:24:43.897139+00:00",
+   "at": "2026-12-28T11:08:03.404662+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   },
   {
-   "at": "2026-12-24T20:24:43.812747+00:00",
+   "at": "2026-12-28T11:07:48.232354+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+   "summary": "Not starting new videos: the daily production limit (8 per 24 h) is reached."
   },
   {
-   "at": "2026-12-24T20:24:42.909543+00:00",
+   "at": "2026-12-28T11:07:48.040545+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+   "summary": "“On This Day, 29 December 1845: Republic of Texas” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
   },
   {
-   "at": "2026-12-24T20:24:42.419258+00:00",
+   "at": "2026-12-28T11:07:47.748917+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T20:24:41.857591+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Freed 74 MB from “Finn the Fish Learns to Swim”: posted on YouTube. The records stay."
-  },
-  {
-   "at": "2026-12-24T19:53:32.451132+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 7 already in production (limit 6)."
+   "summary": "“Tommy the Turtle Learns to Sleep” failed at Research & fact-check again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
