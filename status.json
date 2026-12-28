@@ -1,24 +1,13 @@
 {
- "updated_at": "2026-12-24T20:24:25+00:00",
+ "updated_at": "2026-12-28T11:04:14+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
  "interval_min": 5,
  "uploads": {
-  "done": 2,
+  "done": 0,
   "limit": 4,
-  "videos": [
-   {
-    "title": "Sky the Raindrop Learns About Clouds",
-    "public_at": "2026-12-25T07:35:00+00:00",
-    "url": null
-   },
-   {
-    "title": "Finn the Fish Learns to Swim",
-    "public_at": "2026-12-25T05:25:00+00:00",
-    "url": null
-   }
-  ]
+  "videos": []
  },
  "plan": "",
  "people": {
@@ -29,7 +18,7 @@
   {
    "name": "Science explainers",
    "manager": "Hamza Qureshi",
-   "in_production": 2,
+   "in_production": 1,
    "ready": 0,
    "shelf": []
   },
@@ -43,7 +32,7 @@
   {
    "name": "Cartoon stories",
    "manager": "Areeba Siddiqui",
-   "in_production": 2,
+   "in_production": 1,
    "ready": 0,
    "shelf": []
   }
@@ -53,7 +42,7 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 3,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
@@ -77,14 +66,9 @@
    "workers": [
     {
      "name": "Muneeb Ahmed",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 50,
-     "work": {
-      "title": "Magnetic Marvels: Antiferromagnetic Thin Films",
-      "stage": "script",
-      "message": "Outlining the script",
-      "progress": 0.1
-     }
+     "work": null
     }
    ]
   },
@@ -92,16 +76,16 @@
    "name": "Storyboard",
    "mission": "Plans scenes and visuals for each part of the script.",
    "paused": false,
-   "waiting": 2,
+   "waiting": 1,
    "workers": [
     {
      "name": "Fatima Raza",
      "status": "working",
      "jobs_completed": 43,
      "work": {
-      "title": "Leo the Lion Learns to Roar",
+      "title": "On This Day, 25 December 800: Rome",
       "stage": "storyboard",
-      "message": "Planning scenes 1–4 of 20",
+      "message": "Planning scenes 1–4 of 7",
       "progress": 0.05
      }
     }
@@ -157,14 +141,9 @@
    "workers": [
     {
      "name": "Usman Tariq",
-     "status": "working",
-     "jobs_completed": 29,
-     "work": {
-      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
-      "stage": "quality",
-      "message": "Looking for black frames",
-      "progress": 0.2
-     }
+     "status": "idle",
+     "jobs_completed": 30,
+     "work": null
     }
    ]
   },
@@ -176,9 +155,14 @@
    "workers": [
     {
      "name": "Hira Sheikh",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 56,
-     "work": null
+     "work": {
+      "title": "On This Day, 25 December 1100: Baldwin I of Jerusalem",
+      "stage": "seo",
+      "message": "Writing title, description and tags",
+      "progress": 0.2
+     }
     }
    ]
   },
@@ -186,7 +170,7 @@
    "name": "Analytics & Insights",
    "mission": "Reads channel performance and finds what works.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ali Rana",
@@ -197,55 +181,55 @@
    ]
   }
  ],
- "failed_24h": 17,
+ "failed_24h": 3,
  "decisions": [
   {
-   "at": "2026-12-24T19:53:32.451132+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 7 already in production (limit 6)."
-  },
-  {
-   "at": "2026-12-24T19:53:32.272206+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:53:32.142322+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:53:32.078855+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:53:31.942312+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-24T19:53:31.054170+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Freed 131 MB from “Sky the Raindrop Learns About Clouds”: posted on YouTube. The records stay."
-  },
-  {
-   "at": "2026-12-24T19:53:05.949992+00:00",
+   "at": "2026-12-28T11:04:12.354282+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   },
   {
-   "at": "2026-12-24T19:22:51.813072+00:00",
+   "at": "2026-12-24T20:25:01.642264+00:00",
+   "actor": "Saima Javed",
+   "summary": "Final video review for “On This Day, 25 December 1100: Baldwin I of Jerusalem” approved: Quality control passed (2 warning(s))."
+  },
+  {
+   "at": "2026-12-24T20:25:00.363930+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Not starting new videos: 8 already in production (limit 6)."
+   "summary": "Storyboard: 2 job(s) waiting up to 117 min. They wait for the shared LLM engine (3/2 in use), not for staff: hiring would not help. Later stages go first so finished videos come out sooner."
   },
   {
-   "at": "2026-12-24T19:22:49.786973+00:00",
-   "actor": "Mirza Muneeb Baig",
-   "summary": "Mirza Muneeb Baig approved “Finn the Fish Learns to Swim” (Short, score 0.66) for upload: quality 0.97, expected reach 0.41."
+   "at": "2026-12-24T20:24:44.151585+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Not starting new videos: 6 already in production (limit 6)."
   },
   {
-   "at": "2026-12-24T19:22:32.707381+00:00",
+   "at": "2026-12-24T20:24:43.897139+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sun the Robot Learns About Solar Energy” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T20:24:43.812747+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Why Do Leaves Change Colors in Autumn?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T20:24:42.909543+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Zee the Zebra Learns About Hydration” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T20:24:42.419258+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Does a Refrigerator Work?” failed at Quality control again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-24T20:24:41.857591+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Freed 74 MB from “Finn the Fish Learns to Swim”: posted on YouTube. The records stay."
+  },
+  {
+   "at": "2026-12-24T19:53:32.451132+00:00",
    "actor": "Hamza Qureshi",
    "summary": "Not starting new videos: 7 already in production (limit 6)."
   }
