@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:50:54+00:00",
+ "updated_at": "2026-12-29T10:56:00+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -42,18 +42,13 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 1,
+   "waiting": 0,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "working",
+     "status": "idle",
      "jobs_completed": 30,
-     "work": {
-      "title": null,
-      "stage": null,
-      "message": "Collecting recent research signals",
-      "progress": 0.05
-     }
+     "work": null
     }
    ]
   },
@@ -170,7 +165,7 @@
    ]
   }
  ],
- "failed_24h": 32,
+ "failed_24h": 34,
  "decisions": [
   {
    "at": "2026-12-29T10:50:41.657996+00:00",
