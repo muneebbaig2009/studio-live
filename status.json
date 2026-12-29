@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T11:14:29+00:00",
+ "updated_at": "2026-12-29T10:50:54+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -42,19 +42,18 @@
    "name": "Research & Fact-checking",
    "mission": "Finds topics, gathers sources and verifies every claim.",
    "paused": false,
-   "waiting": 0,
+   "waiting": 1,
    "workers": [
     {
      "name": "Ayesha Siddiqui",
-     "status": "idle",
+     "status": "working",
      "jobs_completed": 30,
-     "work": null
-    },
-    {
-     "name": "Iqra Butt",
-     "status": "idle",
-     "jobs_completed": 2,
-     "work": null
+     "work": {
+      "title": null,
+      "stage": null,
+      "message": "Collecting recent research signals",
+      "progress": 0.05
+     }
     }
    ]
   },
@@ -171,57 +170,57 @@
    ]
   }
  ],
- "failed_24h": 31,
+ "failed_24h": 32,
  "decisions": [
   {
-   "at": "2026-12-28T11:10:54.111017+00:00",
+   "at": "2026-12-29T10:50:41.657996+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“What Would Happen if the Earth Stopped Spinning?” failed at SEO & metadata again after its retries; leaving it for a person."
+   "summary": "Not starting new videos: the daily production limit (8 per 24 h) is reached."
   },
   {
-   "at": "2026-12-28T11:10:23.049434+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-28T11:10:07.756343+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“What Would Happen if the Earth Stopped Spinning?” failed at SEO & metadata; re-running it from SEO & metadata (retry 1)."
-  },
-  {
-   "at": "2026-12-28T11:09:52.110286+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-28T11:09:36.592438+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Final video review for “What Would Happen if the Earth Stopped Spinning?” approved: Quality control passed (2 warning(s))."
-  },
-  {
-   "at": "2026-12-28T11:09:05.489659+00:00",
+   "at": "2026-12-29T10:50:41.370160+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Vertical Green Façades: Urban Cooling Solutions” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-28T11:08:34.442816+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 29 December 1845: Republic of Texas” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-28T11:08:34.221078+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-28T11:08:19.082868+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Vertical Green Façades: Urban Cooling Solutions” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
-  },
-  {
-   "at": "2026-12-28T11:08:03.718100+00:00",
+   "at": "2026-12-29T10:50:41.268936+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“The Art of Daylight Optimization in High-Rise Buildings” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:41.151398+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1959: Richard Feynman” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:41.057258+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1860: French Navy” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:40.904542+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Porous Aluminium: From Defects to Design” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:40.781159+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Sammy the Snail Learns About His Shell” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:40.724268+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“Leo the Lion Learns to Roar” failed at Storyboard again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:40.645694+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“What Would Happen if the Earth Stopped Spinning?” failed at SEO & metadata again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T10:50:40.568322+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1845: Republic of Texas” failed at Research & fact-check again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
