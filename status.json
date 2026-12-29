@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T11:16:20+00:00",
+ "updated_at": "2026-12-29T11:22:11+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -168,54 +168,54 @@
  "failed_24h": 19,
  "decisions": [
   {
-   "at": "2026-12-29T11:08:51.491319+00:00",
+   "at": "2026-12-29T11:22:10.474817+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“Why Do Your Ears Pop When Flying?” failed at Research & fact-check again after its retries; leaving it for a person."
+   "summary": "Not starting new videos: the daily production limit (8 per 24 h) is reached."
   },
   {
-   "at": "2026-12-29T11:08:36.350853+00:00",
+   "at": "2026-12-29T11:22:09.525313+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“On This Day, 31 December 1909: Manhattan Bridge” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-29T11:08:36.135243+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
-  },
-  {
-   "at": "2026-12-29T11:08:21.007309+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“How Do Your Teeth Know When to Grow?” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T11:08:20.813144+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Why Do Your Ears Pop When Flying?” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
-  },
-  {
-   "at": "2026-12-29T11:08:05.664853+00:00",
+   "at": "2026-12-29T11:22:09.506676+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“On This Day, 30 December 1954: National Bureau of Investigation (Finland)” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-29T11:08:05.446616+00:00",
+   "at": "2026-12-29T11:22:09.492200+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+   "summary": "“Vertical Green Façades: Urban Cooling Solutions” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-29T11:07:50.354500+00:00",
+   "at": "2026-12-29T11:22:09.479665+00:00",
    "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 31 December 1909: Manhattan Bridge” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
+   "summary": "“The Art of Daylight Optimization in High-Rise Buildings” failed at Research & fact-check again after its retries; leaving it for a person."
   },
   {
-   "at": "2026-12-29T11:07:50.290214+00:00",
+   "at": "2026-12-29T11:22:09.465193+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1959: Richard Feynman” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T11:22:09.448632+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 30 December 999: AD 999” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T11:22:09.429240+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 29 December 1860: French Navy” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T11:22:09.411544+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“How Do Your Teeth Know When to Grow?” failed at Research & fact-check again after its retries; leaving it for a person."
+  },
+  {
+   "at": "2026-12-29T11:22:09.394941+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“Why Do You Yawn?” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T11:07:50.125815+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "Re-ordered 2 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
   }
  ],
  "lessons": {
