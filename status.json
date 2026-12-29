@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T11:01:05+00:00",
+ "updated_at": "2026-12-29T11:06:10+00:00",
  "off": false,
  "off_reason": "",
  "timezone": "Asia/Karachi",
@@ -25,7 +25,7 @@
   {
    "name": "On this day in history",
    "manager": "Saima Javed",
-   "in_production": 0,
+   "in_production": 2,
    "ready": 0,
    "shelf": []
   },
@@ -165,8 +165,38 @@
    ]
   }
  ],
- "failed_24h": 34,
+ "failed_24h": 23,
  "decisions": [
+  {
+   "at": "2026-12-29T11:06:02.752603+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed started “On This Day, 30 December 999: AD 999” as a long video for 30 December: best waiting history topic (score 0.78 = interest 0.88, confidence 0.80, competition 0.5)."
+  },
+  {
+   "at": "2026-12-29T11:06:02.476842+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "“On This Day, 30 December 2009: Lanzhou–Zhengzhou–Changsha pipeline” failed at Research & fact-check; re-running it from Research & fact-check (retry 1)."
+  },
+  {
+   "at": "2026-12-29T11:05:46.975271+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-29T11:05:31.894431+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Hamza Qureshi started “How Do Plants Absorb Water from the Soil?” as a Short: best waiting science topic (score 0.60 = interest 0.80, confidence 0.35, competition unknown)."
+  },
+  {
+   "at": "2026-12-29T11:05:31.560491+00:00",
+   "actor": "Hamza Qureshi",
+   "summary": "Re-ordered 1 waiting job(s): videos furthest along go first, then topics with the highest interest × confidence."
+  },
+  {
+   "at": "2026-12-29T11:05:16.476795+00:00",
+   "actor": "Saima Javed",
+   "summary": "Saima Javed started “On This Day, 30 December 2009: Lanzhou–Zhengzhou–Changsha pipeline” as a Short for 30 December: best waiting history topic (score 0.78 = interest 0.88, confidence 0.80, competition 0.5)."
+  },
   {
    "at": "2026-12-29T10:50:41.657996+00:00",
    "actor": "Hamza Qureshi",
@@ -186,36 +216,6 @@
    "at": "2026-12-29T10:50:41.151398+00:00",
    "actor": "Hamza Qureshi",
    "summary": "“On This Day, 29 December 1959: Richard Feynman” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:41.057258+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 29 December 1860: French Navy” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:40.904542+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Porous Aluminium: From Defects to Design” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:40.781159+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Sammy the Snail Learns About His Shell” failed at Research & fact-check again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:40.724268+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“Leo the Lion Learns to Roar” failed at Storyboard again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:40.645694+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“What Would Happen if the Earth Stopped Spinning?” failed at SEO & metadata again after its retries; leaving it for a person."
-  },
-  {
-   "at": "2026-12-29T10:50:40.568322+00:00",
-   "actor": "Hamza Qureshi",
-   "summary": "“On This Day, 29 December 1845: Republic of Texas” failed at Research & fact-check again after its retries; leaving it for a person."
   }
  ],
  "lessons": {
